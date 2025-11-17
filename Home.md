@@ -7,10 +7,9 @@
 ## Infos
 
 ### Membres du groupe
-- *Étudiant 1 — Nom à compléter*  
-- *Étudiant 2 — Nom à compléter*  
-- *Étudiant 3 — Nom à compléter*  
-- *Étudiant 4 — Nom à compléter*
+- *Étudiant 1 — ROGER*  
+- *Étudiant 2 — DUCAMP*  
+- *Étudiant 3 — ROEVROS*
 
 ### Sujet du groupe
 > *Décrire brièvement le sujet du projet.*
@@ -22,7 +21,6 @@
 - *[Validation Étudiant 1 – Nom](./Validation_Etudiant1.md)*
 - *[Validation Étudiant 2 – Nom](./Validation_Etudiant2.md)*
 - *[Validation Étudiant 3 – Nom](./Validation_Etudiant3.md)*
-- *[Validation Étudiant 4 – Nom](./Validation_Etudiant4.md)*
 
 ---
 

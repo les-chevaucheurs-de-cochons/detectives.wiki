@@ -2,8 +2,8 @@
 
 ---
 
-## Nom de l’étudiant
-*Nom, prénom à compléter*
+## DUCAMP
+*DUCAMP Diego*
 
 ---
 
