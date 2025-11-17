@@ -18,9 +18,9 @@
 
 ## Validations individuelles
 
-- *[Validation Étudiant 1 – Nom](./Validation_Etudiant1.md)*
-- *[Validation Étudiant 2 – Nom](./Validation_Etudiant2.md)*
-- *[Validation Étudiant 3 – Nom](./Validation_Etudiant3.md)*
+- *[Validation Étudiant 1 – ROGER](./Validation_Etudiant1.md)*
+- *[Validation Étudiant 2 – DUCAMP](./Validation_Etudiant2.md)*
+- *[Validation Étudiant 3 – ROEVROS](./Validation_Etudiant3.md)*
 
 ---
 
