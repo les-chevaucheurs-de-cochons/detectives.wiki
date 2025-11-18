@@ -35,7 +35,7 @@
 
 #### Fournir le texte de la conversation réalisée avec le chatbot !
 *Intégrer la conversation utilisée pour élaborer le cahier des charges. Il y  un bouton "partager en haut à gauche de la page de chat qui permet de télécharger la conversation.*  
-→ *[Échange avec le bot](./Echange_Bot.md)*
+→ *[Échange avec le bot](https://chatgpt.com/g/g-p-690c82e7de60819185f7d83a3dabd6f4)*
 
 ---
 
@@ -46,6 +46,7 @@
 
 #### 2.2 EPIC / User stories
 *(+) L’application est découpée en EPIC et User Stories.*
+- *[Lien vers](./EPIC_User_stories.md)*
 
 #### 2.3 Application obtenue
 *(+++) Le résultat répond au besoin (bonus : les dépasse, agréable à utiliser, joli).*
