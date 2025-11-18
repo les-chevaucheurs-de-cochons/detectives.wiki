@@ -102,4 +102,4 @@
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : ![last update](https://img.shields.io/badge/last_update-2025--11--18-blue)*

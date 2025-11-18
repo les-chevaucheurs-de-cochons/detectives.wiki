@@ -138,6 +138,7 @@ Développer un logiciel de gestion et d'analyse d’enquêtes criminelles permet
 ## 10. 📎 Annexes
 
 - Schéma conceptuel des entités (suspect, affaire, preuve, objet, lieu).
+
 ![Schéma du projet](images/schema1.png)
 ![Schéma du projet](images/schema2.png)
 - Maquette de l’interface graphique principale (“post-it + liens”).
