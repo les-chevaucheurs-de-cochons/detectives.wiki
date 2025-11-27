@@ -11,8 +11,7 @@
 
 ### 1. Séance 1 — Cahier des charges
 *Quelles parties du cahier des charges avez-vous rédigées ?*  
-*Les avez-vous relues, complétées et corrigées ?*  
-*(Contenu et qualité suffisants.)*
+*Les avez-vous relues, complétées et corrigées ?* - Oui, le cahier des charges a été relu et complété par tout le groupe . Cahier de charges complet et précis.
 
 ---
 
