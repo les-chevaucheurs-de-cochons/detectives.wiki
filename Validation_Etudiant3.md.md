@@ -107,4 +107,4 @@ Réalisation du diagramme de la db et les liens entre les différentes tables.
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : [27/11/25]*
