@@ -19,7 +19,7 @@ Réalisation du .docx du cahier des charges.
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-
+Réalisation du diagramme de la db et les liens entre les différentes tables.
 <img width="270" height="196" alt="dev2_DiagrammeDb" src="https://github.com/user-attachments/assets/f24a64e0-e35e-4fb7-8b10-56273c4b2e38" />
 
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
