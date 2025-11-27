@@ -10,15 +10,18 @@
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*Quelles parties du cahier des charges avez-vous rédigées ?*  
-*Les avez-vous relues, complétées et corrigées ?*  
-*(Contenu et qualité suffisants.)*
+Je me suis chargé de discuter avec le bot pour pouvoir bien identifier les besoins du client pour la réalisation du cahier des charges (voir discussion avec le bot dans le wiki).
+
+Réalisation du .docx du cahier des charges.
 
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
+
+<img width="811" height="588" alt="dev2_DiagrammeDb" src="https://github.com/user-attachments/assets/f24a64e0-e35e-4fb7-8b10-56273c4b2e38" />
+
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
 *(Contenu et qualité suffisants.)*
 
