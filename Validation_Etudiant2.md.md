@@ -63,8 +63,16 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 [Commit @dataclass Dans Classe Preuve](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/6f9de058fdd06b49b62d9110cb6c3f18a4727cb3)
 
 ### 5. Séance 2 — Containers
-*Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
+
+**Structures de données utilisées :**
+- listes pour la gestion des collections (affaires, suspects, armes, lieux)  
+- review du code de Diego pour dictionnaires, mappings et comparaisons 
+
+[Commit dictionnaires, classes, ect](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/c3de204148d3578a591bd455056962d452cd6cdb)
+
+[Commit dictionnaires, classes, ect](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/b17b690624d39fac8fa69947b892cf0e121e4a2a)
+
+[Commit dictionnaires, classes, ect](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/d579006cf0b5be0278e726f478f67e8e9b8dcde3)
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
