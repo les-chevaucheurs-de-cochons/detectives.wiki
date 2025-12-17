@@ -135,7 +135,7 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 - visualisation graphique des liens entre affaires  
 - filtres avancés  
 - workflow Git collaboratif  
-- pipeline GitHub Actions (CI)
+- pipeline [GitHub Actions](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/a235f7dbb9c7fc07dec4a81c1aeadd2654fa5584) (CI)
 
 **Exemples bonus remplis :**
 - Application exploitant une base de données  
