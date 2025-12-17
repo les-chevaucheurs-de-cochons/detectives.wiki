@@ -10,7 +10,8 @@
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-Je me suis chargé de discuter avec le bot pour pouvoir bien identifier les besoins du client pour la réalisation du cahier des charges (voir discussion avec le bot dans le wiki).
+Je me suis chargé de discuter avec le bot pour pouvoir bien identifier les besoins du client pour la réalisation du [cahier des charges](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md#2--objectifs-du-projet) (voir discussion avec le bot dans le wiki).
+
 
 Réalisation du .docx du cahier des charges.
 
