@@ -42,7 +42,7 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 - liaison des classes entre elles
 
 
-[Commit Classe Preuve](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/689dca99b16f7232314cc884d5ee129f99bf4c18)
+[Commit Classe Preuve](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/6f9de058fdd06b49b62d9110cb6c3f18a4727cb3)
 
 [Commit Classe Affaire](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/d579006cf0b5be0278e726f478f67e8e9b8dcde3)
 
@@ -54,8 +54,10 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 
 
 ### 4. Séance 2 — @property
-*@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+*@property : utilisation des getters et setters.*   
+*→ Ajouter le lien GitHub correspondant.* 
+
+[Commit @dataclass Dans Classe Affaire](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/d579006cf0b5be0278e726f478f67e8e9b8dcde3)
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
