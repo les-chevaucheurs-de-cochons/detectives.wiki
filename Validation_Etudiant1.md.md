@@ -138,7 +138,7 @@ Tout le monde à  bien participé en général Diego plus sur le backend, Romain
 
 **Utilisation de Git :**
 - commits fréquents et explicites  
-- utilisation de branches dédiées (`gui`, `gui3`)  
+- utilisation de branches dédiées (`gui`, `gui3`, `test-unitest`)  
 - pull requests validées et mergées  
 - historique clair montrant l’évolution du projet
 
