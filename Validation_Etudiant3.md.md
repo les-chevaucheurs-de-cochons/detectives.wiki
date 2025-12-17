@@ -31,28 +31,34 @@ Réalisation du diagramme de la db et les liens entre les différentes tables.
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-[gestion_enquete.py](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py) est l'exemple le plus parlant. La classe [GestionEnquetes](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L14) définit, instancie et utilise  Affaire.create(), Suspect.create(), etc. dans  action_ajouter(),  choisir_ou_creer_suspects().
+[gestion_enquete.py](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py) est l’exemple le plus parlant. La classe [GestionEnquetes](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L14) définit, instancie et utilise :
+	•[creer_affaire()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L20) dans [action_ajouter()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L589)
+	•[creer_suspect()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L51) dans [choisir_ou_creer_suspects()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L75)
+	•[creer_arme()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L85) dans [choisir_ou_creer_armes()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L144)
+	•[creer_lieu()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L134) dans [choisir_ou_creer_lieux()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L216)
 
 ### 4. Séance 2 — @property
-*@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+Utilisation des getters dans tous les modèles + CLI :
+	•[Affaire.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/affaire.py#L41) dans [lister_affaires_court()](url)
+	•[Suspect.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/suspect.py#L24)dans [action_lister()](url)
+	•[Arme.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/arme.py#L23) dans [choisir_ou_creer_armes()](url)
 
 ### 5. Séance 2 — Containers
-*Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
+
+affaires_cli.py  utilise :
+	•	Listes : [Filtrage statut](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/dbc20a429d09656ece4cab5cf14acf6d80cfffbe/cli/affaires_cli.py#L459)
+	•	Ensembles : [IDs suspects](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/dbc20a429d09656ece4cab5cf14acf6d80cfffbe/cli/affaires_cli.py#L531)
+
+gestion_enquete.py utilise :
+	•	Dictionnaires : [Ville lookup](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L123){"code_postal": cp, "nom": nom} 
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *→ Ajouter le lien GitHub correspondant.*
 
 ### 7. Séance 2 — Avancé
-*Utilisation d’au moins trois fonctionnalités parmi :*  
-- *expressions régulières*  
-- *filtres et maps*  
-- *fonctions lambda*  
-- *générateurs (hors property)*  
-- *décorateurs*  
-*→ Ajouter trois liens GitHub correspondant.*
+•	Regex : [valider_date_fr()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/dbc20a429d09656ece4cab5cf14acf6d80cfffbe/cli/affaires_cli.py#L13)
+•	Filtres : [action_filtre()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/dbc20a429d09656ece4cab5cf14acf6d80cfffbe/cli/affaires_cli.py#L436)
 
 ---
 
@@ -68,16 +74,13 @@ Réalisation du diagramme de la db et les liens entre les différentes tables.
 ## Comprendre et participer à l’organisation d’un projet informatique
 
 ### 9. Séance 3 — Participation
-*Expliquer votre apport dans le projet :*  
-- *en pratique*  
-- *dans l’organisation*
+
+Nous avons su correctement répartir la charge de travail. J'ai la sensation que chacun y a donné du sien et à niveau égal. Personnellement je me suis d'abord beaucoup penché sur le CLI et ensuite sur la résolution de certains bugs persistants dans le CLI ou le GUI.
+
+La plupart du temps nous discutions rapidement des modifications apportées, ou alors on travaillait directement en appel + partage d'écran.
 
 ### 10. Séance 3 — Git
-*Expliquer votre usage de Git :*  
-- *format de noms de commits*  
-- *nombre de commits*  
-- *utilisation de branches*  
-- *autres éléments pertinents*
+Branches personnelles, commits, pull requests avec review, merges sur main, et GitHub Project pour gestion visuelle des tâches.
 
 ---
 
