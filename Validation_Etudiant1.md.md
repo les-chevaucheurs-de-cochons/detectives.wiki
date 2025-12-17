@@ -35,6 +35,9 @@ J’ai participé activement à la conception et à l’évolution du diagramme 
 
 Le diagramme UML a été mis à jour régulièrement pour refléter l’architecture finale du projet.
 
+<img width="607" height="1242" alt="dsfsdfdsf" src="https://github.com/user-attachments/assets/5f39b322-c51f-4b0b-b0c7-d30be0527f8f" />
+<img width="912" height="791" alt="dskfdg2" src="https://github.com/user-attachments/assets/2e80a174-ad84-466b-95b7-9381492687af" />
+
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
@@ -46,7 +49,6 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 - instanciation des objets via des méthodes dédiées  
 - utilisation cohérente des objets dans la logique métier
 
-👉 *Lien GitHub : classes métier et backend*
 
 ---
 
@@ -105,20 +107,18 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 
-**Spécifications définies :**
-- une affaire doit posséder une date valide existante  
-- un code postal ne peut pas être créé s’il existe déjà dans la base
+- Test unitaire sur la création d'une affaire.
+- Test unitaire sur l'unicité du code postal.
+- Test unitaire sur la liaison d'un affaire a un suspect avec vérif direct en BDD.
 
-**Validation :**
-- tests manuels systématiques  
-- validation automatique partielle via initialisation contrôlée du projet
+[Commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/38104a5d0df89e779f990597f748759a02c26300)
 
-👉 *Lien GitHub : logique de validation*
 ## Comprendre et participer à l’organisation d’un projet informatique
 
 ### 9. Séance 3 — Participation
 
 **Apport pratique :**
+Tout le monde à  bien participé en général Diego plus sur le backend, Romain sur le CLI et moi sur le GUI, mais chacun a pu reciew et ecrire un peu de code partout.
 
 [- développement avancé de l’interface graphique (Tkinter)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/6d03123a34be251aa58659bf154970ec356bdc9a)
 - mise en place du mur d’enquête interactif ([canvas](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/48361ba97334456e49c08fec5fcf93f40ef5ec17), [post-it](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/48361ba97334456e49c08fec5fcf93f40ef5ec17), [liens visuels](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/c0f3bf5645bb3ae84f5a3c484a4a4ee554de6399))  
@@ -126,6 +126,9 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 
 **Apport organisationnel :**
 - travail structuré via branches Git  
+
+<img width="1337" height="742" alt="Capture d&#39;écran 2025-12-17 204726" src="https://github.com/user-attachments/assets/8aff3ceb-64e0-4324-96cc-ee39bdf7ccee" />
+
 - intégration et amélioration du code des autres membres  
 - participation active aux pull requests
 
