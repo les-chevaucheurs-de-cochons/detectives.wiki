@@ -23,8 +23,6 @@ Réalisation du diagramme de la db et les liens entre les différentes tables.
 
 <img width="304" height="264" alt="image" src="https://github.com/user-attachments/assets/3fb673e3-d436-4290-a753-d506d9364136" />
 
-*À quelles parties du diagramme de classes avez-vous collaboré ?*  
-*(Contenu et qualité suffisants.)*
 
 ---
 
@@ -32,10 +30,15 @@ Réalisation du diagramme de la db et les liens entre les différentes tables.
 
 ### 3. Séance 1 — Base OO
 [gestion_enquete.py](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py) est l’exemple le plus parlant. La classe [GestionEnquetes](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L14) définit, instancie et utilise :
-	•[creer_affaire()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L20) dans [action_ajouter()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L589)
-	•[creer_suspect()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L51) dans [choisir_ou_creer_suspects()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L75)
-	•[creer_arme()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L85) dans [choisir_ou_creer_armes()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L144)
-	•[creer_lieu()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L134) dans [choisir_ou_creer_lieux()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L216)
+
+[creer_affaire()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L20) dans [action_ajouter()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L589)
+
+[creer_suspect()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L51) dans [choisir_ou_creer_suspects()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L75)
+
+[creer_arme()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L85) dans [choisir_ou_creer_armes()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L144)
+
+[creer_lieu()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L134) dans [choisir_ou_creer_lieux()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L216)
+
 
 ### 4. Séance 2 — @property
 Utilisation des getters dans tous les modèles + CLI :
