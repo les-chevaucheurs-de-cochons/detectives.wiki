@@ -42,9 +42,9 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 - liaison des classes entre elles
 
 
-[Commit Classes](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/689dca99b16f7232314cc884d5ee129f99bf4c18)
+[Commit Classe Preuve](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/689dca99b16f7232314cc884d5ee129f99bf4c18)
 
-[Commit @property](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/3d3181fe18e8774f68e3485cf98477e4211efeb5)
+[Commit Classe Affaire](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/d579006cf0b5be0278e726f478f67e8e9b8dcde3)
 
 [Commit @property](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/3d3181fe18e8774f68e3485cf98477e4211efeb5)
 
