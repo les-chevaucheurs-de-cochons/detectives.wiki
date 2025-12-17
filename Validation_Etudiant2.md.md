@@ -123,9 +123,16 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 ## Comprendre et participer à l’organisation d’un projet informatique
 
 ### 9. Séance 3 — Participation
-*Expliquer votre apport dans le projet :*  
-- *en pratique*  
-- *dans l’organisation*
+
+**Apport pratique :**
+- Toute la realisation du Backend + aide a la conception du Gui ainsi que plusieurs test Cli, Integration de l'Authentification dans le Gui ainsi que le Cli.
+
+[Commit Backend](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/3883e3b239452a39d80d895866e7b716a844ff98](https://github.com/les-chevaucheurs-de-cochons/detectives/tree/main/backend)
+
+**Apport organisationnel :**
+- Tout le monde à  bien participé en général Louis plus sur le Gui, Romain sur le CLI et moi sur le Backend, mais chacun a pu review et ecrire un peu de code partout.
+- Plusieurs reunions en bibliotheque en groupe et des appels planifiés casi toutes les semaines, on avait pas besoin de demander a quelqu'un de travailler, tout le monde savait quoi faire grace a nos appels hebdomadaires .
+- intégration et amélioration + review des code des autres membres  
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
