@@ -104,9 +104,14 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
-*Deux spécifications bien rédigées.*  
-*Deux tests unitaires pertinents.*  
-*→ Ajouter le lien GitHub correspondant.*
+
+**Spécifications définies :**
+- une affaire doit posséder une date valide existante  
+- un code postal ne peut pas être créé s’il existe déjà dans la base
+
+**Validation :**
+- tests manuels systématiques  
+- validation automatique partielle via initialisation contrôlée du projet
 
 ---
 
@@ -128,27 +133,24 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 
 ## Bonus
 
-*Lister et expliquer, avec liens github, les éléments valorisants, par exemple:*  
-- *Quantité de travail exceptionnelle*  
-- *Qualité du travail remarquable*  
-- *Concepts avancés bien utilisés*  
-- *Réalisation particulièrement intéressante* → *ajouter lien GitHub*  
-- *Explications claires et structurées*  
-- *Description sous forme de User Story*
+**Éléments valorisants du projet :**
+- application complète avec CLI et GUI synchronisés  
+- exploitation d’une base de données SQLite  
+- architecture de type *Model – View – Controller logique*  
+- système de logs  
+- visualisation graphique des liens entre affaires  
+- filtres avancés  
+- workflow Git collaboratif  
+- pipeline [GitHub Actions](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/a235f7dbb9c7fc07dec4a81c1aeadd2654fa5584) (CI)
 
-### *Exemples supplémentaires possibles :*
-- *Application communiquant via des sockets*  
-- *Application exploitant une base de données*  
-- *Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones*  
-- *Programmation concurrente*  
-- *Packaging complet d’une application (exécutable autonome)*  
-- *Mise en place d’un système de logs adéquat*  
-- *Workflow collaboratif Git (branches parallèles)*  
-- *Automatisation d’étapes DevOps (CI/CD)*  
-- *Pipeline avec GitHub Actions*  
-- *Script automatisant des tâches système*
-- *...*
+**Exemples bonus remplis :**
+- Application exploitant une base de données  
+- Architecture MV*  
+- Système de logs  
+- Workflow Git collaboratif  
+- Automatisation CI avec GitHub Actions
+- Création d'un exécutable
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : 17/12/2025*
