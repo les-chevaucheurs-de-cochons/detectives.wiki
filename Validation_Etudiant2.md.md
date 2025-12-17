@@ -54,10 +54,13 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 
 
 ### 4. Séance 2 — @property
-*@property : utilisation des getters et setters.*   
-*→ Ajouter le lien GitHub correspondant.* 
 
-[Commit @dataclass Dans Classe Affaire](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/d579006cf0b5be0278e726f478f67e8e9b8dcde3)
+**Utilisation de `@property` :**
+- encapsuler l’attribut type de la classe Preuve 
+- attribut est stocké de manière interne sous la forme _type et accessible via une propriété
+- améliore la lisibilité du code et prépare la classe à de futures validations
+
+[Commit @dataclass Dans Classe Preuve](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/6f9de058fdd06b49b62d9110cb6c3f18a4727cb3)
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
