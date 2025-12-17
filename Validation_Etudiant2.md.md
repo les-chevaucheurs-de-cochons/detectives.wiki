@@ -19,6 +19,7 @@ J’ai notamment contribué à :
 - définir clairement les objectifs a atteindre lors du projet 
 
 Le cahier des charges a été relu, complété et corrigé tout au long du projet afin de rester cohérent avec les fonctionnalités réellement implémentées.
+
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
