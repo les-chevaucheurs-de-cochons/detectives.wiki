@@ -10,8 +10,7 @@
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-Je me suis chargé de discuter avec le bot pour pouvoir bien identifier les besoins du client pour la réalisation du [cahier des charges](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md) (voir discussion avec le bot dans le wiki).
-
+Je me suis chargé de discuter avec le bot pour pouvoir bien identifier les besoins du client pour la réalisation du [cahier des charges](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md) (voir [discussion avec le bot](https://chatgpt.com/g/g-p-690c82e7de60819185f7d83a3dabd6f4)).
 
 Réalisation du .docx du cahier des charges.
 
@@ -32,8 +31,7 @@ Réalisation du diagramme de la db et les liens entre les différentes tables.
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-*Principes orienté-objet : définir, instancier et utiliser.*  
-*→ Ajouter le lien GitHub correspondant.*
+[gestion_enquete.py](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py) est l'exemple le plus parlant. La classe [GestionEnquetes](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L14) définit, instancie et utilise  Affaire.create(), Suspect.create(), etc. dans  action_ajouter(),  choisir_ou_creer_suspects().
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
