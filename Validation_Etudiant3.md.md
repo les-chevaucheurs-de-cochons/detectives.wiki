@@ -21,7 +21,7 @@ Réalisation du .docx du cahier des charges.
 ### 2. Séance 1 — Diagramme UML
 Réalisation du diagramme de la db et les liens entre les différentes tables.
 
-![diagrammeDb](<img width="912" height="791" alt="diagrammeDb" src="https://github.com/user-attachments/assets/6cd50b81-8eff-46ea-9667-cbf77d14559f" />)
+<img width="912" height="791" alt="image" src="https://github.com/user-attachments/assets/3fb673e3-d436-4290-a753-d506d9364136" />
 
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
 *(Contenu et qualité suffisants.)*
