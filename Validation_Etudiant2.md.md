@@ -135,11 +135,18 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 - intégration et amélioration + review des code des autres membres  
 
 ### 10. Séance 3 — Git
-*Expliquer votre usage de Git :*  
-- *format de noms de commits*  
-- *nombre de commits*  
-- *utilisation de branches*  
-- *autres éléments pertinents*
+
+**Utilisation de Git :**
+- commits fréquents et explicites  
+- utilisation de branches dédiées (Diego-Branch) avant de merge dans le main  
+- pull requests validées et mergées  
+- historique clair montrant l’évolution du projet
+- utilisation et avancée du projet grace a l'onglet "Projet" de Guithub (trés utile)
+
+**Éléments notables :**
+- collaboration active à plusieurs 
+- travail collectif lorsequ'un membre etait perdu 
+- amélioration continue du projet
 
 ---
 
