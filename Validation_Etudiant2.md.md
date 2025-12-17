@@ -106,12 +106,14 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 ### 8. Séance 3 — Spécifications et tests unitaires
 
 **Spécifications définies :**
-- une affaire doit posséder une date valide existante  
+- un utilisateur doit encoder le password correcte afin de rentrer dans le Cli / Gui   
 - un code postal ne peut pas être créé s’il existe déjà dans la base
 
 **Validation :**
 - tests manuels systématiques  
 - validation automatique partielle via initialisation contrôlée du projet
+
+[Commit Class Auth](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/61a2dd034d6b4844d0a42e962107e305c10480dc)
 
 ---
 
