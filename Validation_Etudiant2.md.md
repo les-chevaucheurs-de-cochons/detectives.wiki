@@ -46,9 +46,11 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 
 [Commit Classe Affaire](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/d579006cf0b5be0278e726f478f67e8e9b8dcde3)
 
-[Commit @property](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/3d3181fe18e8774f68e3485cf98477e4211efeb5)
+[Commit Classe Suspect](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/b17b690624d39fac8fa69947b892cf0e121e4a2a)
 
-[Commit @property](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/3d3181fe18e8774f68e3485cf98477e4211efeb5)
+[Commit Classe Arme](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/f608d8f0933540b04726ff8e2e9b39ea1302582f)
+
+[Commit Classe Lieu](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/c3de204148d3578a591bd455056962d452cd6cdb)
 
 
 ### 4. Séance 2 — @property
