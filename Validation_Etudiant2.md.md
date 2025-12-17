@@ -78,10 +78,10 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 ### 6. Séance 2 — Exception
 
 **Gestion des exceptions :**
-- validation des entrées utilisateur (utilisateur et password)
+- validation des entrées utilisateur (utilisateur et password) , si password incorrecte , pas acces au cli 
 - Review de commit de Louis sur utilisation de `try / except` 
 
-[Commit Utilisateur / Password](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/61a2dd034d6b4844d0a42e962107e305c10480dc)
+[Commit Utilisateur / Password](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/d48223c3cabf9430cac250880a33229b2e71489f)
 
 [Utilisation de `try / except`](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
 
