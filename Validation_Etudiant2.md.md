@@ -10,9 +10,15 @@
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*Quelles parties du cahier des charges avez-vous rédigées ?*  
-*Les avez-vous relues, complétées et corrigées ?* - Oui, le cahier des charges a été relu et complété par tout le groupe . Cahier de charges complet et précis.
 
+**Travail réalisé :**  
+J’ai participé à la rédaction du cahier des charges fonctionnel du projet , au niveau de la définition du probleme et des idées concernant le stockage des données. **.
+
+J’ai notamment contribué à :
+- les classes a implementer ainsi que la liaison logiques entre elles (gestion des affaires, suspects, armes, lieux)  
+- définir clairement les objectifs a atteindre lors du projet 
+
+Le cahier des charges a été relu, complété et corrigé tout au long du projet afin de rester cohérent avec les fonctionnalités réellement implémentées.
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
