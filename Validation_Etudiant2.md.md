@@ -107,13 +107,16 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 
 **Spécifications définies :**
 - un utilisateur doit encoder le password correcte afin de rentrer dans le Cli / Gui   
-- un code postal ne peut pas être créé s’il existe déjà dans la base
+- un code postal ne peut pas être créé s’il existe déjà dans la base (Louis)
 
 **Validation :**
-- tests manuels systématiques  
+- tests manuels systématiques de toute nouvelle implementation 
 - validation automatique partielle via initialisation contrôlée du projet
+- review test pipeline de Louis
 
 [Commit Class Auth](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/61a2dd034d6b4844d0a42e962107e305c10480dc)
+
+[Commit Louis](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/3883e3b239452a39d80d895866e7b716a844ff98)
 
 ---
 
