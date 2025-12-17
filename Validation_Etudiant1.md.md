@@ -57,6 +57,7 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 - accès contrôlé aux données (ex : positions visuelles dans le GUI)  
 - amélioration de la lisibilité et de la sécurité du code
 
+
 [Commit @property](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/3d3181fe18e8774f68e3485cf98477e4211efeb5)
 
 ---
@@ -90,6 +91,7 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 ### 7. Séance 2 — Avancé
 
 **Fonctionnalités avancées utilisées :**
+
 [- expressions régulières (validation de format de date)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
 
 [- fonctions lambda (affichage et filtres dynamiques)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
@@ -105,6 +107,7 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 ### 9. Séance 3 — Participation
 
 **Apport pratique :**
+
 [- développement avancé de l’interface graphique (Tkinter)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/6d03123a34be251aa58659bf154970ec356bdc9a)
 - mise en place du mur d’enquête interactif ([canvas](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/48361ba97334456e49c08fec5fcf93f40ef5ec17), [post-it](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/48361ba97334456e49c08fec5fcf93f40ef5ec17), [liens visuels](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/c0f3bf5645bb3ae84f5a3c484a4a4ee554de6399))  
 - ajout de filtres avancés [(dates, armes, suspects)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
