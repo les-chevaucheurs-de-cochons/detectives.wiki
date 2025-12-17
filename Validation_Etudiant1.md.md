@@ -29,8 +29,7 @@ Le cahier des charges a été relu, complété et corrigé tout au long du proje
 
 **Apport personnel :**  
 J’ai participé activement à la conception et à l’évolution du diagramme UML :
-- modélisation des classes principales (`Affaire`, `Suspect`, `Arme`, `Lieu`, `Ville`, `Agent`)  
-- mise en place des relations (relations N–N via tables de liaison)  
+- modélisation des classes principales (`Affaire`, `Suspect`, `Arme`, `Lieu`, `Ville`, `Agent`) 
 - séparation claire entre la logique métier (`GestionEnquetes`) et les interfaces utilisateur (CLI / GUI)
 
 Le diagramme UML a été mis à jour régulièrement pour refléter l’architecture finale du projet.
