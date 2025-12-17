@@ -34,8 +34,19 @@ J’ai surtout aidé a la conception du Diagramme par l'apport d'idée logiques 
 Le diagramme UML a été mis à jour régulièrement pour refléter l’architecture finale du projet.
 
 ### 3. Séance 1 — Base OO
-*Principes orienté-objet : définir, instancier et utiliser.*  
-*→ Ajouter le lien GitHub correspondant.*
+
+**Principes orientés objet :**
+- Creation des classes dans le backend
+- instanciation des objets via des méthodes dédiées  
+- utilisation cohérente des objets dans la logique métier
+- liaison des classes entre elles
+
+689dca99b16f7232314cc884d5ee129f99bf4c18
+[Commit @property](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/689dca99b16f7232314cc884d5ee129f99bf4c18)
+[Commit @property](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/3d3181fe18e8774f68e3485cf98477e4211efeb5)
+[Commit @property](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/3d3181fe18e8774f68e3485cf98477e4211efeb5)
+[Commit @property](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/3d3181fe18e8774f68e3485cf98477e4211efeb5)
+
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
