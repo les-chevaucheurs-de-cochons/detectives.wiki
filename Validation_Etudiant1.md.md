@@ -101,7 +101,19 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 [- logique de filtrage avancée (dates, armes, suspects)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
 
 ---
+## Valider le code produit
 
+### 8. Séance 3 — Spécifications et tests unitaires
+
+**Spécifications définies :**
+- une affaire doit posséder une date valide existante  
+- un code postal ne peut pas être créé s’il existe déjà dans la base
+
+**Validation :**
+- tests manuels systématiques  
+- validation automatique partielle via initialisation contrôlée du projet
+
+👉 *Lien GitHub : logique de validation*
 ## Comprendre et participer à l’organisation d’un projet informatique
 
 ### 9. Séance 3 — Participation
