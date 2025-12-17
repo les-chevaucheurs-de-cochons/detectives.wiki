@@ -76,8 +76,15 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 [Commit dictionnaires, Affaire, ect](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/d579006cf0b5be0278e726f478f67e8e9b8dcde3)
 
 ### 6. Séance 2 — Exception
-*Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+
+**Gestion des exceptions :**
+- validation des entrées utilisateur (utilisateur et password)
+- Review de commit de Louis sur utilisation de `try / except` 
+
+[Commit Utilisateur / Password](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/61a2dd034d6b4844d0a42e962107e305c10480dc)
+
+[Utilisation de `try / except`](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
+
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
