@@ -25,12 +25,13 @@ Le cahier des charges a été relu, complété et corrigé tout au long du proje
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-*À quelles parties du diagramme de classes avez-vous collaboré ?*  
-*(Contenu et qualité suffisants.)*
 
----
+**Apport personnel :**  
+J’ai surtout aidé a la conception du Diagramme par l'apport d'idée logiques qui devaient se trouver sur celui ci :
+- aide a la modélisation des classes principales (`Affaire`, `Suspect`, `Arme`, `Lieu`, `Ville`, `Agent`)  
+- mise en place des relations entre futures classes et possibles caracteristiques de celles-ci
 
-## Écrire une application Python, en suivant les bonnes pratiques de programmation
+Le diagramme UML a été mis à jour régulièrement pour refléter l’architecture finale du projet.
 
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
