@@ -147,10 +147,13 @@ Le projet sera considéré comme validé lorsque les critères suivants seront r
 ### Équipe projet (3 membres)
 
 - 👨‍💻 **Développeur backend**  
+  Conception du moteur de données, implémentation de la logique métier, gestion de la base de données SQLite et des liaisons entre entités.
 
-- 🧑‍🎨 **Développeur interface**  
+- 🧑‍🎨 **Développeur interface graphique (GUI)**  
+  Développement de l’interface graphique avec Tkinter, conception du mur d’enquête (post-it et liens), gestion des interactions utilisateur et des filtres visuels.
 
-- 🧑‍🎨 **Développeur cli** 
+- 💻 **Développeur interface en ligne de commande (CLI)**  
+  Développement de l’interface en ligne de commande, mise en place des menus interactifs, gestion des opérations CRUD via la CLI et interconnexion avec le moteur backend.
 
 ### 🧰 Outils et ressources
 
