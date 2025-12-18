@@ -91,7 +91,6 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 - fonctions lambda : Slicing sur tuple dans lieu.py
 - générateurs : range dans l'Auth
 - décorateurs : @classmethod dans lieu.py
-*→ Ajouter trois liens GitHub correspondant.*
 
 [Commit @classmethod, Lieu](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/c3de204148d3578a591bd455056962d452cd6cdb)
 
