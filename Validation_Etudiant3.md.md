@@ -42,26 +42,35 @@ Réalisation du diagramme de la db et les liens entre les différentes tables.
 
 ### 4. Séance 2 — @property
 Utilisation des getters dans tous les modèles + CLI :
-	•[Affaire.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/affaire.py#L41) dans [lister_affaires_court()](url)
-	•[Suspect.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/suspect.py#L24)dans [action_lister()](url)
-	•[Arme.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/arme.py#L23) dans [choisir_ou_creer_armes()](url)
+
+[Affaire.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/affaire.py#L41) dans [lister_affaires_court()](url)
+
+[Suspect.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/suspect.py#L24)dans [action_lister()](url)
+
+[Arme.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/arme.py#L23) dans [choisir_ou_creer_armes()](url)
 
 ### 5. Séance 2 — Containers
 
 affaires_cli.py  utilise :
-	•	Listes : [Filtrage statut](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/dbc20a429d09656ece4cab5cf14acf6d80cfffbe/cli/affaires_cli.py#L459)
-	•	Ensembles : [IDs suspects](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/dbc20a429d09656ece4cab5cf14acf6d80cfffbe/cli/affaires_cli.py#L531)
+
+Listes : [Filtrage statut](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/dbc20a429d09656ece4cab5cf14acf6d80cfffbe/cli/affaires_cli.py#L459)
+
+Ensembles : [IDs suspects](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/dbc20a429d09656ece4cab5cf14acf6d80cfffbe/cli/affaires_cli.py#L531)
+
 
 gestion_enquete.py utilise :
-	•	Dictionnaires : [Ville lookup](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L123){"code_postal": cp, "nom": nom} 
+
+Dictionnaires : [Ville lookup](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L123){"code_postal": cp, "nom": nom} 
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *→ Ajouter le lien GitHub correspondant.*
 
 ### 7. Séance 2 — Avancé
-•	Regex : [valider_date_fr()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/dbc20a429d09656ece4cab5cf14acf6d80cfffbe/cli/affaires_cli.py#L13)
-•	Filtres : [action_filtre()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/dbc20a429d09656ece4cab5cf14acf6d80cfffbe/cli/affaires_cli.py#L436)
+
+Regex : [valider_date_fr()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/dbc20a429d09656ece4cab5cf14acf6d80cfffbe/cli/affaires_cli.py#L13)
+
+Filtres : [action_filtre()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/dbc20a429d09656ece4cab5cf14acf6d80cfffbe/cli/affaires_cli.py#L436)
 
 ---
 
@@ -109,6 +118,15 @@ Branches personnelles, commits, pull requests avec review, merges sur main, et G
 - *Pipeline avec GitHub Actions*  
 - *Script automatisant des tâches système*
 - *...*
+
+Application exploitant une base de données
+
+SQLite avec liaisons many-to-many : 
+
+[AffaireSuspect](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L169)
+[AffaireArme](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/affaire.py#L70)
+
+[AffaireLieu](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/affaire.py#L85)
 
 ---
 
