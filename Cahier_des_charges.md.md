@@ -105,33 +105,64 @@ Développer un logiciel de gestion et d'analyse d’enquêtes criminelles permet
 | Rapport technique et démo | Semaine 6 |
 
 ---
+## 8. ✅ Critères de validation / d’acceptation
 
-## 8. ✅ Critères de validation / acceptation
+Le projet sera considéré comme validé lorsque les critères suivants seront remplis :
 
-- Les deux interfaces utilisent la même base de données.
-- Chaque fonctionnalité CRUD fonctionne correctement.
-- Les liens entre affaires sont correctement identifiés et affichés.
-- Rapidité d’exécution.
-- Interface graphique ergonomique et claire.
-- Code commenté, structuré et conforme aux bonnes pratiques Python.
-- Maquette de l'interface graphique principale ("post-it + liens").
-![Exemple de maquette](images/exemple.png)
-- Exemple de commande CLI :
-  lien arme "Colt 45" Présente dans les affaires #123 et #145 (suspect commun : John Doe) "Vol au musée" -y Affaire #211 créée avec statut "en cours".
+- Les interfaces **CLI et GUI** utilisent **la même base de données SQLite**, garantissant la cohérence et la persistance des données.
+- Les fonctionnalités **CRUD** (création, consultation, modification et suppression) sont opérationnelles pour l’ensemble des entités :
+  *Affaires, Suspects, Armes, Lieux et Villes*.
+- Les **liaisons entre affaires et entités** (suspects, armes, lieux) fonctionnent correctement et sont stockées en base de données.
+- Les **liens entre affaires** sont identifiés dynamiquement sur base d’éléments communs (suspects, armes ou lieux) et sont :
+  - visibles sur le mur d’enquête graphique,
+  - détaillés via une interaction utilisateur (clic sur le lien).
+- Les **filtres** (par dates, armes, suspects, lieux, statut) permettent de restreindre correctement la liste des affaires affichées.
+- Les **règles de validation métier** sont respectées :
+  - dates valides et existantes,
+  - unicité des codes postaux,
+  - contrôle des champs obligatoires.
+- Les performances sont suffisantes pour une utilisation fluide (temps de réponse immédiat pour les opérations courantes).
+- L’interface graphique est **ergonomique, claire et intuitive**, reposant sur une représentation visuelle de type *mur d’enquête* (post-it et liens).
+- Le code est :
+  - structuré et modulaire,
+  - commenté de manière pertinente,
+  - conforme aux bonnes pratiques Python (programmation orientée objet, encapsulation, gestion des erreurs).
+- Des **tests unitaires** couvrent les règles métier essentielles (création d’affaire, unicité des villes, liaisons).
+- Un **pipeline d’intégration continue (GitHub Actions)** valide automatiquement l’initialisation de la base et l’exécution des tests unitaires.
+
+**Exemples attendus :**
+- Via la **CLI** :
+  - création d’une affaire avec message de confirmation,
+  - ajout d’un suspect, d’une arme ou d’un lieu à une affaire existante,
+  - consultation des entités liées à une affaire via les menus.
+- Via la **GUI** :
+  - affichage des affaires sous forme de post-it,
+  - affichage de liens entre affaires partageant des éléments communs,
+  - affichage détaillé expliquant précisément la nature du lien (suspect, arme ou lieu commun).
 
 ---
 
 ## 9. 👥 Ressources et responsabilités
 
 ### Équipe projet (3 membres)
-- 👨‍💻 Développeur principal : conception du moteur de données et CLI.
-- 🧑‍🎨 Développeur interface : création de la GUI et gestion des interactions visuelles.
-- 🧪 Responsable technique : intégration, tests, documentation.
+
+- 👨‍💻 **Développeur backend**  
+
+- 🧑‍🎨 **Développeur interface**  
+
+- 🧑‍🎨 **Développeur cli** 
 
 ### 🧰 Outils et ressources
-- Environnement de développement : IntelliJ IDEA, GitHub.
-- Librairies Python : Tkinter.
-- Temps estimé : 6 semaines.
+
+- **Langage** : Python  
+- **Base de données** : SQLite  
+- **Interface graphique** : Tkinter  
+- **Contrôle de version** : Git / GitHub  
+- **CI/CD** : GitHub Actions  
+- **Environnement de développement** : IntelliJ IDEA / PyCharm / VS Code  
+
+**Temps estimé de réalisation** : 6 semaines.
+
 
 ---
 
