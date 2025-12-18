@@ -12,12 +12,12 @@
 ### 1. Séance 1 — Cahier des charges
 
 **Travail réalisé :**  
-J’ai participé à la rédaction du cahier des charges fonctionnel du projet notament sur une review **Gestion d’enquêtes criminelles**.
 
-J’ai notamment contribué à :
-- la définition des fonctionnalités principales (gestion des affaires, suspects, armes, lieux)  
-- la distinction entre interface CLI et interface GUI  
-- la prise en compte des contraintes techniques (Python, SQLite, Tkinter, Git)
+| Question                                                  | Justification                                                                                                                   | Lien                                                                                                                                                                                                                                                                                                                                                                                                                                |
+|-----------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Quelles parties du cahier de charges avez-vous rédigées ? | J'ai travailler sur les points 7,8,9 et 10                                                                                      | [Point 7](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md#-livrables-et-%C3%A9ch%C3%A9ances), [Point 8](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md#8--crit%C3%A8res-de-validation--dacceptation),[Point 9](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md#9--ressources-et-responsabilit%C3%A9s), [Point 10](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md#10--annexes) |
+| Relues, complétées et corrigées ?                         | J'ai relu les points 1 à 6 affin de donner un feedback.                                                                         |                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| Contenu et qualité suffisants.                            | Je pense que le contenu est de qualité, j'ai passé les points 7,8,9,10 dans Chat gpt affin de coriger les fautes d'orthographe. |                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
 Le cahier des charges a été relu, complété et corrigé tout au long du projet afin de rester cohérent avec les fonctionnalités réellement implémentées.
 
@@ -27,15 +27,11 @@ Le cahier des charges a été relu, complété et corrigé tout au long du proje
 
 ### 2. Séance 1 — Diagramme UML
 
-**Apport personnel :**  
-J’ai participé activement à la conception et à l’évolution du diagramme UML :
-- modélisation des classes principales (`Affaire`, `Suspect`, `Arme`, `Lieu`, `Ville`, `Agent`) 
-- séparation claire entre la logique métier (`GestionEnquetes`) et les interfaces utilisateur (CLI / GUI)
+| Question | Justification                                                                                                                                                            | Image |
+|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|
+|A quelles parties du diagramme de classes avez-vous collaboré ?| J'ai  participé a l'iddée du fait qu'il y aurait une classe de gestion qui ferait une interface pour le gui, cli, l'uml s'est ensuite fait au fur et a mesure du projet. | <img width="800" height="1200" alt="dsfsdfdsf" src="https://github.com/user-attachments/assets/5f39b322-c51f-4b0b-b0c7-d30be0527f8f" />
+|
 
-Le diagramme UML a été mis à jour régulièrement pour refléter l’architecture finale du projet.
-
-<img width="607" height="1242" alt="dsfsdfdsf" src="https://github.com/user-attachments/assets/5f39b322-c51f-4b0b-b0c7-d30be0527f8f" />
-<img width="912" height="791" alt="dskfdg2" src="https://github.com/user-attachments/assets/2e80a174-ad84-466b-95b7-9381492687af" />
 
 ---
 
