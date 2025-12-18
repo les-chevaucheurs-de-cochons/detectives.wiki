@@ -173,12 +173,12 @@ Le projet sera considéré comme validé lorsque les critères suivants seront r
 
 - **Diagramme UML applicatif**  
   Représentation des classes principales du projet (GestionEnquetes, Affaire, Suspect, Arme, Lieu, Ville, Agent), de leurs attributs et des relations entre elles, incluant les interfaces **CLI** et **GUI** connectées au moteur métier commun.
-<img width="912" height="791" alt="dskfdg2" src="https://github.com/user-attachments/assets/f1b748e4-74ea-4821-9683-a1d8e17fd815" />
+<img width="607" height="1242" alt="dsfsdfdsf" src="https://github.com/user-attachments/assets/ba80dedd-e628-400a-ac2d-c6ad474c1df7" />
 
 - **Diagramme UML de la base de données**  
   Modélisation des tables SQLite correspondant aux entités du projet, avec les clés primaires, clés étrangères et tables de liaison (AffaireSuspect, AffaireArme, AffaireLieu), assurant la cohérence entre la logique applicative et le stockage des données.
+<img width="912" height="791" alt="dskfdg2" src="https://github.com/user-attachments/assets/f1b748e4-74ea-4821-9683-a1d8e17fd815" />
 
-<img width="607" height="1242" alt="dsfsdfdsf" src="https://github.com/user-attachments/assets/ba80dedd-e628-400a-ac2d-c6ad474c1df7" />
 
 
 
