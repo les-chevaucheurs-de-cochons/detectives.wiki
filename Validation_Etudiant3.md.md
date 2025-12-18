@@ -32,7 +32,13 @@
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+→ Ajouter le lien GitHub correspondant.
+
+Sur le modèle **Suspect**, j'ai ajouté la propriété **[a_casier avec getter + setter et son décorateur `@ensure_bool`](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/ce28e808bbd9c8a2dd924fb23bc79514b8fd0909/backend/suspect.py#L36-L43)**, permettant d'accéder et modifier l'information de casier judiciaire de façon encapsulée, tout en appliquant des règles de validation métier via le champ **[ `casier` de la dataclass](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/ce28e808bbd9c8a2dd924fb23bc79514b8fd0909/backend/suspect.py#L22)**.
+
+**Le commit** : [feat(suspect): ajoute gestion du casier judiciaire](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/30b8b9875c53f09a7150f3397555c4c08fb6cbf5)
+
+
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
@@ -41,6 +47,13 @@
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *→ Ajouter le lien GitHub correspondant.*
+
+J’ai créé une exception personnalisée [ValidationSuspectError](url), utilisée pour valider que l’attribut a_casier reçoit bien une valeur booléenne ( True  ou  False ).
+Cette exception est levée dans le décorateur  @ensure_bool  dès qu’une valeur non booléenne est affectée au setter  a_casier, ce qui empêche d’enregistrer un casier invalide sur un suspect.
+Elle est ensuite attrapée dans un petit bloc de code d’exemple placé en fin de fichier, qui montre le comportement normal ( True / False ) et le cas d’erreur contrôlé lorsque l’on essaye de mettre  s.a_casier = "oui" .
+
+**Le commit** : [feat: ValidationSuspectError complète (définir/lancer/attraper)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/fe17408eca4378f448a432cd1aaa334851524510)
+
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
