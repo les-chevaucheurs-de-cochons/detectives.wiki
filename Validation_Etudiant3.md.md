@@ -56,11 +56,12 @@ affaires_cli.py  utilise :
 Listes : [Filtrage statut](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/dbc20a429d09656ece4cab5cf14acf6d80cfffbe/cli/affaires_cli.py#L459)
 
 Ensembles : [IDs suspects](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/dbc20a429d09656ece4cab5cf14acf6d80cfffbe/cli/affaires_cli.py#L531)
+ 
 
 
 gestion_enquete.py utilise :
 
-Dictionnaires : [Ville lookup](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L123){"code_postal": cp, "nom": nom} 
+Dictionnaires : [Ville lookup](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L123)
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
@@ -123,10 +124,11 @@ Application exploitant une base de données
 
 SQLite avec liaisons many-to-many : 
 
-[AffaireSuspect](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L169)
-[AffaireArme](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/affaire.py#L70)
+[AffaireSuspect](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L197)
 
-[AffaireLieu](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/affaire.py#L85)
+[AffaireArme](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L208)
+
+[AffaireLieu](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/gestion_enquete.py#L219)
 
 ---
 
