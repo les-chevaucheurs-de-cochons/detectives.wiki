@@ -171,11 +171,14 @@ Le projet sera considéré comme validé lorsque les critères suivants seront r
 
 ## 10. 📎 Annexes
 
-- Schéma conceptuel des entités (suspect, affaire, preuve, objet, lieu).
+- **Diagramme UML applicatif**  
+  Représentation des classes principales du projet (GestionEnquetes, Affaire, Suspect, Arme, Lieu, Ville, Agent), de leurs attributs et des relations entre elles, incluant les interfaces **CLI** et **GUI** connectées au moteur métier commun.
+<img width="912" height="791" alt="dskfdg2" src="https://github.com/user-attachments/assets/f1b748e4-74ea-4821-9683-a1d8e17fd815" />
 
-![Schéma du projet](images/schema1.png)
-![Schéma du projet](images/schema2.png)
-- Maquette de l’interface graphique principale (“post-it + liens”).
+- **Diagramme UML de la base de données**  
+  Modélisation des tables SQLite correspondant aux entités du projet, avec les clés primaires, clés étrangères et tables de liaison (AffaireSuspect, AffaireArme, AffaireLieu), assurant la cohérence entre la logique applicative et le stockage des données.
 
-### 📝 Exemples de commandes CLI
+<img width="607" height="1242" alt="dsfsdfdsf" src="https://github.com/user-attachments/assets/ba80dedd-e628-400a-ac2d-c6ad474c1df7" />
+
+
 
