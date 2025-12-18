@@ -43,11 +43,11 @@ Réalisation du diagramme de la db et les liens entre les différentes tables.
 ### 4. Séance 2 — @property
 Utilisation des getters dans tous les modèles + CLI :
 
-[Affaire.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/affaire.py#L41) dans [lister_affaires_court()](url)
+[Affaire.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/affaire.py#L41) dans [lister_affaires_court()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L62)
 
-[Suspect.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/suspect.py#L24)dans [action_lister()](url)
+[Suspect.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/suspect.py#L24)dans [action_lister()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L354)
 
-[Arme.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/arme.py#L23) dans [choisir_ou_creer_armes()](url)
+[Arme.uid](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/backend/arme.py#L23) dans [choisir_ou_creer_armes()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/2136087715195912fa41357c68b78ff29f7762e4/cli/affaires_cli.py#L144)
 
 ### 5. Séance 2 — Containers
 
@@ -132,4 +132,4 @@ SQLite avec liaisons many-to-many :
 
 ---
 
-*Dernière mise à jour : [27/11/25]*
+*Dernière mise à jour : [18/12/25]*
