@@ -158,7 +158,7 @@ Le projet sera considéré comme validé lorsque les critères suivants seront r
 - **Interface graphique** : Tkinter  
 - **Contrôle de version** : Git / GitHub  
 - **CI/CD** : GitHub Actions  
-- **Environnement de développement** : IntelliJ IDEA / PyCharm / VS Code  
+- **Environnement de développement** : IntelliJ IDEA / VS Code  
 
 **Temps estimé de réalisation** : 6 semaines.
 
