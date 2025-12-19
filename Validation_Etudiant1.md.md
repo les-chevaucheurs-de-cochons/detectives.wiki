@@ -74,25 +74,34 @@ Ici dans le setter de mon icon de fenêtre([ligne 33](), [commit](url)), je fais
 ### 7. Séance 2 — Avancé
 
 **Fonctionnalités avancées utilisées :**
-
-[- expressions régulières (validation de format de date)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
-
-[- fonctions lambda (affichage et filtres dynamiques)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
-
-[- compréhensions de listes et ensembles](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
-
-[- logique de filtrage avancée (dates, armes, suspects)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
+Ici il y a une expressions régulières([ligne 30](url), [commit](url)) pour vérifier le format du fichier demander(.ico).
+Ici, il y a un décorateur @staticmethod ([ligne 90](url), [commit](url)) affin de faire une fonction juste utile qui n'accède pas a l'objet.
+Ici, il y a un map qui change ma chaine de caractères en 2 nombres([ligne 92](url), [commit](url)).
 
 ---
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 
-- Test unitaire sur la création d'une affaire.
-- Test unitaire sur l'unicité du code postal.
-- Test unitaire sur la liaison d'un affaire a un suspect avec vérif direct en BDD.
+## Fonction `creer_affaire` [Lien docstring/fonction](url)
 
-[Commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/38104a5d0df89e779f990597f748759a02c26300)
+| # | Entrées (inputs) | Action testée | Résultat attendu |
+|---|------------------|---------------|------------------|
+| 1 | Titre = "Test Affaire"<br>Date = "01-01-2025"<br>Ville = "TestVille"<br>Code postal = "9999"<br>Statut = "en cours" | Création d’une affaire | Affaire créée avec un `id_affaire` non nul |
+| 2 | Statut = "classée" | Modification de l’affaire | Le statut est mis à jour |
+| 3 | id_affaire valide | Suppression de l’affaire | L’affaire n’est plus récupérable (`None`) |
+
+---
+
+## Fonction `creer_ville` [Lien docstring/fonction](url)
+
+| # | Entrées (inputs) | Action testée | Résultat attendu |
+|---|------------------|---------------|------------------|
+| 1 | Code postal = "1000"<br>Nom = "Bruxelles" | Création d’une ville | Ville créée et récupérable |
+| 2 | Code postal = "1000"<br>Nom = "AutreVille" | Tentative de doublon | Exception levée |
+
+[Commit1](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/38104a5d0df89e779f990597f748759a02c26300)
+[Commit2](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/38104a5d0df89e779f990597f748759a02c26300)
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
