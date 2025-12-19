@@ -27,10 +27,12 @@ Le cahier des charges a été relu, complété et corrigé tout au long du proje
 
 ### 2. Séance 1 — Diagramme UML
 
+
 | Question | Justification                                                                                                                                                            | Image |
 |----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|
 |A quelles parties du diagramme de classes avez-vous collaboré ?| J'ai  participé a l'iddée du fait qu'il y aurait une classe de gestion qui ferait une interface pour le gui, cli, l'uml s'est ensuite fait au fur et a mesure du projet. | <img width="800" height="1200" alt="dsfsdfdsf" src="https://github.com/user-attachments/assets/5f39b322-c51f-4b0b-b0c7-d30be0527f8f" />
-|
+|Quelles classes avez-vous implémentées ?| J'ai implementé la classe main_window qui gère la fenêtre pricipale du gui(le reste du gui ayant été principalement gènérer par IA générative).                          |
+|Quelles classes du diagramme de classes avez vous corrigées ?| J'ai corrigè la classe Lieu et Arme en leurs retirants des variables qui servaient pour le gui et qui mainenant ne servent plus(en l'occurence des coordonées x,y)       |
 
 
 ---
@@ -40,48 +42,32 @@ Le cahier des charges a été relu, complété et corrigé tout au long du proje
 ### 3. Séance 1 — Base OO
 
 **Principes orientés objet :**
-- définition de classes métier  
-- instanciation des objets via des méthodes dédiées  
-- utilisation cohérente des objets dans la logique métier
 
+J'ai créer la classe MainWindow(qui hérite de tkinter afin d'avoir tous les éléments pour créer la fenêtre) qui sert de base pour le gui, qui prend dans son contructeur une instance de la GestionEnquetes.
+[Lien du commit](url)
+Elle est instancier dans la variable app [ligne 21](url)
 
 ---
 
 ### 4. Séance 2 — `@property`
 
-**Utilisation de `@property` :**
-- encapsulation des attributs  
-- accès contrôlé aux données (ex : positions visuelles dans le GUI)  
-- amélioration de la lisibilité et de la sécurité du code
+@property : utilisation des getters et setters.
+J'utilise 2 getters et setters dans la classe MainWindow.
 
-
-[Commit @property](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/3d3181fe18e8774f68e3485cf98477e4211efeb5)
+Les premiers getter/setter sert pour la définition du titre de le fenêtre [ligne 11](url) et [ligne 14](url). [commit](url).
+Les second servent pour icone de la fenêtre [ligne 24](url) et [ligne 28](url). [commit](url).
 
 ---
 
 ### 5. Séance 2 — Containers
 
-**Structures de données utilisées :**
-- listes pour la gestion des collections (affaires, suspects, armes, lieux)  
-- review du code de Diego pour dictionnaires, mappings et comparaisons 
-
-[Commit dictionnaires, classes, ect](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/3d3181fe18e8774f68e3485cf98477e4211efeb5)
-
-[Commit dictionnaires, classes, ect](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/c3de204148d3578a591bd455056962d452cd6cdb)
-
-[Commit dictionnaires, classes, ect](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/b17b690624d39fac8fa69947b892cf0e121e4a2a)
-
-[Commit dictionnaires, classes, ect](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/d579006cf0b5be0278e726f478f67e8e9b8dcde3)
+Ici menu_label([ligne 84](url), [commit](url)) sert a contenir la liste des labels pour un petits menu d'actions.
 
 ---
 
 ### 6. Séance 2 — Exception
-
-**Gestion des exceptions :**
-- validation des entrées utilisateur (dates invalides, champs obligatoires)
-- utilisation de `try / except` pour sécuriser les conversions de dates
-
-[Utilisation de `try / except`](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
+Ici, dans le setter de titre([ligne 17](), [commit](url))je vérifie si la chaine de caractères est vide et si elle l'est, je capture l'érreur avec un raise.
+Ici dans le setter de mon icon de fenêtre([ligne 33](), [commit](url)), je fais un try exept pour ne pas avoir un crash si l'icon n'existe pas.
 
 ---
 
