@@ -15,6 +15,7 @@ Romain Roevros
 *(Contenu et qualité suffisants.)*
 
 Je me suis occupé de la [discussion avec le chatbot client](https://chatgpt.com/g/g-p-690c82e7de60819185f7d83a3dabd6f4). Grâce à ces échanges j'ai pu identifier les fonctionnalités à implanter au futur programme. Point 1, 2 et 3 du [cahier des charges](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md).
+
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
@@ -44,11 +45,22 @@ Sur le modèle **Suspect**, j'ai ajouté la propriété **[a_casier avec getter 
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 *→ Ajouter le lien GitHub correspondant.*
 
-Dans mon interface CLI ( main_cli.py ), j’utilise plusieurs structures de données natives de Python pour manipuler les entités du projet. Par exemple, dans  action_filtre , je construis dynamiquement une liste d’affaires filtrées en fonction de différents critères (date, statut, texte, suspect ou arme) en parcourant la liste retournée par  gestion.get_affaires()  et en ajoutant les affaires correspondantes dans une nouvelle liste  résultats.
+Une utilisation de création de liste : 
 
-J’utilise également des ensembles (set) pour extraire et comparer efficacement les identifiants liés. Par exemple, pour filtrer les affaires par suspect ou par arme (choix == "5" et choix == "6"), je construis un set des identifiants de suspects ({s.id_suspect for s in a.get_suspects()} ) ou d’armes ( {ar.id_arme for ar in a.get_armes()} ) pour chaque affaire, puis je teste l’appartenance de l’ID choisi dans ces ensembles. De même dans action_liens, j’utilise des ensembles d’IDs (ids_lieux_ref, ids_suspects_ref, ids_armes_ref) et des opérations d’intersection (&) pour trouver rapidement les lieux, suspects et armes communs entre deux affaires. 
+Dans [affaires_cli.py](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/3e0e3ca6559ecfeaad1785e558d60548f0aa8bb3/cli/affaires_cli.py#L488-L493)
 
-Ces usages montrent que j’emploie personnellement des listes et des ensembles pour filtrer, croiser et rechercher des informations métier dans le CLI, en exploitant les capacités des containers Python pour gérer des collections d’objets de manière expressive et efficace. 
+Une utilisation de dictionnaire : 
+
+Dans [affaires_cli.py](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/3e0e3ca6559ecfeaad1785e558d60548f0aa8bb3/cli/affaires_cli.py#L697-L704)
+
+Une utilisation de création d'ensemble set: 
+
+Dans [affaires_cli.py](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/3e0e3ca6559ecfeaad1785e558d60548f0aa8bb3/cli/affaires_cli.py#L552-L557)
+
+Une utilisation de tuple : 
+
+Dans [affaires_cli.py](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/3e0e3ca6559ecfeaad1785e558d60548f0aa8bb3/cli/affaires_cli.py#L321-L323)
+
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
@@ -79,11 +91,11 @@ Elle est ensuite attrapée dans un [petit bloc de code d’exemple](https://gith
 *Deux tests unitaires pertinents.*  
 *→ Ajouter le lien GitHub correspondant.*
 
-### Spécification 1 –  demander_casier() 
+**Spécification 1 –  demander_casier()**
 
 Si l’utilisateur saisit o, oui, y ou yes (insensible à la casse et aux espaces), la fonction demander_casier() renvoie True. Si l’utilisateur saisit n ,non ou no, elle renvoie  False. Pour toute autre valeur, une exception CasierFormatError est levée puis attrapée dans la fonction, un message d’erreur est affiché et la saisie est redemandée jusqu’à ce qu’une réponse valide soit fournie.
 
-### Spécification 2 – Filtre par suspect dans action_filtre()
+**Spécification 2 – Filtre par suspect dans action_filtre()**
 
 Lorsque l’utilisateur choisit le filtre « Par suspect » dans action_filtre(), le programme affiche tous les suspects existants, demande un identifiant, puis ne conserve que les affaires pour lesquelles l’identifiant du suspect choisi apparaît dans l’ensemble des id_suspect liés à chaque affaire. Le résultat final est une liste d’affaires réduite aux seules affaires liées à ce suspect, ou un message « Aucun résultat » si aucune affaire ne correspond.
 
