@@ -44,8 +44,8 @@ Le cahier des charges a été relu, complété et corrigé tout au long du proje
 **Principes orientés objet :**
 
 J'ai créer la classe MainWindow(qui hérite de tkinter afin d'avoir tous les éléments pour créer la fenêtre) qui sert de base pour le gui, qui prend dans son contructeur une instance de la GestionEnquetes.
-[Lien du commit](url)
-Elle est instancier dans la variable app [ligne 21](url)
+[Lien du commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/7a62f1a9e5e60ce5aadc65a3017164395b70db62)
+Elle est instancier dans la variable app [ligne 21](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/main/main_window.py#L21)
 
 ---
 
@@ -54,36 +54,37 @@ Elle est instancier dans la variable app [ligne 21](url)
 @property : utilisation des getters et setters.
 J'utilise 2 getters et setters dans la classe MainWindow.
 
-Les premiers getter/setter sert pour la définition du titre de le fenêtre [ligne 11](url) et [ligne 14](url). [commit](url).
-Les second servent pour icone de la fenêtre [ligne 24](url) et [ligne 28](url). [commit](url).
+Les premiers getter/setter sert pour la définition du titre de le fenêtre [ligne 11](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/main/gui/main_window.py#L11) et [ligne 16](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/main/gui/main_window.py#L16). [commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/7a62f1a9e5e60ce5aadc65a3017164395b70db62).
+Les second servent pour icone de la fenêtre [ligne 25](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/main/gui/main_window.py#L25) et [ligne 28](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/main/gui/main_window.py#L28). [commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/7a62f1a9e5e60ce5aadc65a3017164395b70db62).
 
 ---
 
 ### 5. Séance 2 — Containers
 
-Ici menu_label([ligne 84](url), [commit](url)) sert a contenir la liste des labels pour un petits menu d'actions.
+Ici menu_label([ligne 101](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/main/gui/main_window.py#L101), [commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/2dc584ee238e2fc7878bc40c0a3e4b7a2585f5d8)) sert a contenir la liste des labels pour un petits menu d'actions.
+Ici resolutions([ligne 50](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/main/gui/main_window.py#L50), [commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/a7dc526c9a15a4ebd5bc633b57b90cae901cb765) sert a contenir une liste de résolutions qui servent à choisir la hauteur/largeur de la fenêtre.
 
 ---
 
 ### 6. Séance 2 — Exception
-Ici, dans le setter de titre([ligne 17](), [commit](url))je vérifie si la chaine de caractères est vide et si elle l'est, je capture l'érreur avec un raise.
-Ici dans le setter de mon icon de fenêtre([ligne 33](), [commit](url)), je fais un try exept pour ne pas avoir un crash si l'icon n'existe pas.
+Ici, dans le setter de titre([ligne 18](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/main/gui/main_window.py#L18), [commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/7a62f1a9e5e60ce5aadc65a3017164395b70db62))je vérifie si la chaine de caractères est vide et si elle l'est, je capture l'érreur avec un raise.
+Ici dans le setter de mon icon de fenêtre([ligne 35](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/main/gui/main_window.py#L35), [commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/7a62f1a9e5e60ce5aadc65a3017164395b70db62)), je fais un try exept pour ne pas avoir un crash si l'icon n'existe pas.
 
 ---
 
 ### 7. Séance 2 — Avancé
 
 **Fonctionnalités avancées utilisées :**
-Ici il y a une expressions régulières([ligne 30](url), [commit](url)) pour vérifier le format du fichier demander(.ico).
-Ici, il y a un décorateur @staticmethod ([ligne 90](url), [commit](url)) affin de faire une fonction juste utile qui n'accède pas a l'objet.
-Ici, il y a un map qui change ma chaine de caractères en 2 nombres([ligne 92](url), [commit](url)).
+Ici il y a une expressions régulières([ligne 30](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/main/gui/main_window.py#L30), [commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/639f434ace70a075ae6fc9ccd2a5884ce47f81e6)) pour vérifier le format du fichier demander(.ico).
+Ici, il y a un décorateur @staticmethod ([ligne 90](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/main/gui/main_window.py#L90), [commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/a7dc526c9a15a4ebd5bc633b57b90cae901cb765)) affin de faire une fonction juste utile qui n'accède pas a l'objet.
+Ici, il y a un map qui change ma chaine de caractères en 2 nombres([ligne 92](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/main/gui/main_window.py#L92), [commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/a7dc526c9a15a4ebd5bc633b57b90cae901cb765)).
 
 ---
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 
-Fonction `creer_affaire` [Lien docstring/fonction](url)
+Fonction `creer_affaire` [Lien docstring/fonction](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/main/test/test.py#L25)
 
 | # | Entrées (inputs) | Action testée | Résultat attendu |
 |---|------------------|---------------|------------------|
@@ -93,7 +94,7 @@ Fonction `creer_affaire` [Lien docstring/fonction](url)
 
 ---
 
-Fonction `creer_ville` [Lien docstring/fonction](url)
+Fonction `creer_ville` [Lien docstring/fonction](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/main/test/test.py#L68)
 
 | # | Entrées (inputs) | Action testée | Résultat attendu |
 |---|------------------|---------------|------------------|
@@ -101,7 +102,7 @@ Fonction `creer_ville` [Lien docstring/fonction](url)
 | 2 | Code postal = "1000"<br>Nom = "AutreVille" | Tentative de doublon | Exception levée |
 
 [Commit1](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/38104a5d0df89e779f990597f748759a02c26300)
-[Commit2](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/38104a5d0df89e779f990597f748759a02c26300)
+[Commit2](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/04e14d30eddfa716fa1192ae2fc7a84d2d44e43d)
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
