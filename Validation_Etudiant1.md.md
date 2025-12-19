@@ -83,7 +83,7 @@ Ici, il y a un map qui change ma chaine de caractères en 2 nombres([ligne 92](u
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 
-## Fonction `creer_affaire` [Lien docstring/fonction](url)
+Fonction `creer_affaire` [Lien docstring/fonction](url)
 
 | # | Entrées (inputs) | Action testée | Résultat attendu |
 |---|------------------|---------------|------------------|
@@ -93,7 +93,7 @@ Ici, il y a un map qui change ma chaine de caractères en 2 nombres([ligne 92](u
 
 ---
 
-## Fonction `creer_ville` [Lien docstring/fonction](url)
+Fonction `creer_ville` [Lien docstring/fonction](url)
 
 | # | Entrées (inputs) | Action testée | Résultat attendu |
 |---|------------------|---------------|------------------|
