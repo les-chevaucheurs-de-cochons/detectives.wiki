@@ -47,7 +47,6 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 - Creation des classes dans le backend
 - instanciation des objets via des méthodes dédiées  
 - utilisation cohérente des objets dans la logique métier
-- liaison des classes entre elles
 
 
 [Commit Classe Preuve](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/6f9de058fdd06b49b62d9110cb6c3f18a4727cb3)
