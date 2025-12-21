@@ -29,9 +29,9 @@ Le cahier des charges a été relu, complété et corrigé tout au long du proje
 
 #### À quelles parties du diagramme de classes avez-vous collaboré ?
 J’ai participé à l’idée globale de l’architecture, notamment au fait qu’il y aurait  
-une **classe de gestion centrale** servant d’interface entre le **GUI**, le **CLI** et la logique métier.
+une classe de gestion centrale servant d’interface entre le GUI, le CLI, j'ai aussi travailler sur une partie de la BDD.
 
-Le diagramme UML s’est ensuite construit **progressivement**, au fur et à mesure de l’avancement du projet.
+Le diagramme UML s’est ensuite construit progressivement, au fur et à mesure de l’avancement du projet.
 
 <img width="400" height="600" alt="Diagramme UML" src="https://github.com/user-attachments/assets/5f39b322-c51f-4b0b-b0c7-d30be0527f8f" />
 
@@ -39,11 +39,11 @@ Le diagramme UML s’est ensuite construit **progressivement**, au fur et à mes
 #### Quelles classes avez-vous implémentées ?
 J’ai implémenté la classe MainWindow, qui gère la fenêtre principale de l’interface graphique (GUI).
 
-Le reste du GUI a été principalement généré à l’aide d’outils d’IA générative, puis adapté si nécessaire.
+Le reste du GUI a été en partie généré à l’aide d’outils d’IA générative, puis adapté si nécessaire.
 
 #### Quelles classes du diagramme de classes avez-vous corrigées ?
 J’ai corrigé les classes Lieu et Arme en supprimant des variables qui étaient initialement prévues pour le GUI  
-mais qui ne sont plus utilisées, notamment les coordonnées x et y.
+mais qui ne sont plus utilisées, notamment les coordonnées x et y. [commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/a4c6c5dbbd839e1f3600e83849da22fda8cf0bd8)
 
 
 
