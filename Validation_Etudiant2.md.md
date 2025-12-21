@@ -37,7 +37,7 @@ Le cahier des charges a été relu, complété et corrigé tout au long du proje
 
 **Apport personnel :**  
 J’ai surtout aidé a la conception du Diagramme par l'apport d'idée logiques qui devaient se trouver sur celui ci :
-- aide a la modélisation des classes principales (`Affaire`, `Suspect`, `Arme`, `Lieu`, `Ville`, `Agent`)  
+- aide a la modélisation des classes principales (`Affaire`, `Suspect`, `Arme`, `Lieu`)  
 - mise en place des relations entre futures classes et possibles caracteristiques de celles-ci
 
 <img width="134" height="181" alt="suspect" src="https://github.com/user-attachments/assets/c1a3248a-dac1-4cc8-af53-8bd8247c314c" />
@@ -45,6 +45,9 @@ J’ai surtout aidé a la conception du Diagramme par l'apport d'idée logiques 
 <img width="134" height="195" alt="affaire" src="https://github.com/user-attachments/assets/3a396cf5-16d4-464d-8074-7d1a601f8cfa" />
 
 <img width="149" height="144" alt="arme" src="https://github.com/user-attachments/assets/8a92b9e4-9984-4060-bbff-dc7e1060e8d9" />
+
+<img width="110" height="148" alt="lieu" src="https://github.com/user-attachments/assets/341ac61a-b70f-466f-9389-100d8c199475" />
+
 
 
 Le diagramme UML a été mis à jour régulièrement pour refléter l’architecture finale du projet.
