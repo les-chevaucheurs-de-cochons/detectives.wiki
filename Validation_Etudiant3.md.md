@@ -24,6 +24,34 @@ Je me suis occupé de la [discussion avec le chatbot client](https://chatgpt.com
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
 *(Contenu et qualité suffisants.)*
 
+J’ai participé à l’élaboration du premier diagramme de classes en début de projet, notamment pour définir les entités principales (Affaire, Suspect, Arme, Lieu) et leurs relations de base. En revanche, je ne me suis pas chargé de l’actualiser lorsque de nouvelles classes et fonctionnalités ont été ajoutées en fin de projet, cette mise à jour ayant été réalisée par d’autres membres de l’équipe.
+
+Donc celui-ci:
+
+
+
+
+
+Et non celui-ci:
+
+<img width="202" height="414" alt="528241599-ba80dedd-e628-400a-ac2d-c6ad474c1df7" src="https://github.com/user-attachments/assets/f6921465-31cb-46ba-bb27-c0d7729fea90" />
+
+
+De même pour le diagramme de la db, j'ai participé à l'élaboration de celui-ci:
+
+
+<img width="307" height="208" alt="db" src="https://github.com/user-attachments/assets/a06b7978-58f9-4582-8f47-e6d2a007eb69" />
+
+
+
+Et non celui-ci:
+
+
+<img width="304" height="264" alt="db2" src="https://github.com/user-attachments/assets/6341e42b-ec01-4013-9fd6-611551be64c0" />
+
+
+
+
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
@@ -31,6 +59,28 @@ Je me suis occupé de la [discussion avec le chatbot client](https://chatgpt.com
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
 *→ Ajouter le lien GitHub correspondant.*
+
+
+Exemple de définition de classe : 
+
+[Class CasierFormatError(Exception)](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/ad8fef3dd553b9aac4f04c491f14181df1c90ad7/cli/affaires_cli.py#L9-L22)
+
+**Le commit :** [feat(suspect): ajoute gestion du casier judiciaire](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/30b8b9875c53f09a7150f3397555c4c08fb6cbf5)
+
+
+Exemple d'instance : 
+
+[Création d'objet](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/ad8fef3dd553b9aac4f04c491f14181df1c90ad7/test/test_suspect_casier.py#L9)
+
+**Le commit :** [feat(suspect): ajoute gestion du casier judiciaire](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/30b8b9875c53f09a7150f3397555c4c08fb6cbf5)
+
+
+Exemple d'utilisation : 
+
+[Utilisation objets Suspect](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/ad8fef3dd553b9aac4f04c491f14181df1c90ad7/cli/affaires_cli.py#L132-L140)
+
+**Le commit :**[databse.py modifié (gestion des liens)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/99f58d66b06da4c1fee3d9ae195a4f9955fdda6f)
+
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
@@ -81,6 +131,19 @@ Elle est ensuite attrapée dans un [petit bloc de code d’exemple](https://gith
 - *générateurs (hors property)*  
 - *décorateurs*  
 *→ Ajouter trois liens GitHub correspondant.*
+
+**Expressions régulières**
+
+Dans cli/affaires_cli.py, j'utilise re.match pour valider une date au format français dans [valider_date_fr](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/ad8fef3dd553b9aac4f04c491f14181df1c90ad7/cli/affaires_cli.py#L29-L37)
+
+**Décorateurs**
+
+Dans backend/suspect.py, décorateur standard @property et son setter pour a_casier et décorateur personnalisé @ensure_bool. [lien](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/ad8fef3dd553b9aac4f04c491f14181df1c90ad7/backend/suspect.py#L24-L77)
+
+**Filtres**
+
+Dans cli/affaires_cli.py, utilisation des compréhensions de liste et des sets pour filtrer et sélectionner des données. [lien1](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/ad8fef3dd553b9aac4f04c491f14181df1c90ad7/cli/affaires_cli.py#L526-L530)[lien2](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/ad8fef3dd553b9aac4f04c491f14181df1c90ad7/cli/affaires_cli.py#L552-L557)
+
 
 ---
 
@@ -138,7 +201,7 @@ J'ai fais plusieurs commits, les premiers n'étant pas très clairs car très co
 
 **Format et nombre de commits :**
 
-J'ai fais 8 commits (en dehors des commits de merge), chacun assez lourds car n'ayant pas pensé directement à la clarté des modifications apportées au code. les titres de ceux si sont relativement clairs dans le cadre d'un projet comme celui-ci.
+J'ai fait 8 commits (en dehors des commits de merge), chacun assez lourds car n'ayant pas pensé directement à la clarté des modifications apportées au code. les titres de ceux si sont relativement clairs dans le cadre d'un projet comme celui-ci.
 
 
 **Utilisation de branches** 
@@ -169,6 +232,20 @@ Au début du projet j'ai créé une branche perso " CRUD-CLI " que j'ai gardé t
 - *Pipeline avec GitHub Actions*  
 - *Script automatisant des tâches système*
 - *...*
+
+**Architecture type MVW (backend + CLI + GUI)**
+
+Le projet a :
+
+un backend (modification de suspect.py et ajout des liaisons claires avec la db
+un CLI ( cli/affaires_cli.py, beaucoup codé personnellement)
+un GUI (aidé à tester et corriger)
+
+**Concepts avancés bien utilisés**
+
+décorateurs : @ensure_bool pour a_casier + usage de @property.
+expressions régulières : valider_date_fr avec re.match dans affaires_cli.py. 
+exceptions personnalisées : ValidationSuspectError et CasierFormatError.
 
 ---
 
