@@ -40,6 +40,13 @@ J’ai surtout aidé a la conception du Diagramme par l'apport d'idée logiques 
 - aide a la modélisation des classes principales (`Affaire`, `Suspect`, `Arme`, `Lieu`, `Ville`, `Agent`)  
 - mise en place des relations entre futures classes et possibles caracteristiques de celles-ci
 
+<img width="134" height="181" alt="suspect" src="https://github.com/user-attachments/assets/c1a3248a-dac1-4cc8-af53-8bd8247c314c" />
+
+<img width="134" height="195" alt="affaire" src="https://github.com/user-attachments/assets/3a396cf5-16d4-464d-8074-7d1a601f8cfa" />
+
+<img width="149" height="144" alt="arme" src="https://github.com/user-attachments/assets/8a92b9e4-9984-4060-bbff-dc7e1060e8d9" />
+
+
 Le diagramme UML a été mis à jour régulièrement pour refléter l’architecture finale du projet.
 
 ### 3. Séance 1 — Base OO
