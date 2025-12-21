@@ -128,13 +128,12 @@ Tout le monde à  bien participé en général Diego plus sur le backend, Romain
 ### 10. Séance 3 — Git
 
 **Utilisation de Git :**
-- commits fréquents et explicites. Exemple : 
+- commits fréquents(un peu plus de 41) et explicites. J'ai éssayer d'en faire assez régulièrement mais parfois c'est compliquer. Exemple de commit: 
 <img width="658" height="579" alt="image" src="https://github.com/user-attachments/assets/400487f4-0614-4b96-89fc-ab9e92c61e97" />
 <img width="422" height="138" alt="image" src="https://github.com/user-attachments/assets/e00bd300-cdc2-426c-a5e8-4def73884435" />
 
 - utilisation de branches dédiées (`gui`, `gui3`, `test-unitest`)(voir image point 9.)
-- pull requests validées et mergées  
-- historique clair montrant l’évolution du projet
+- pull requests validées et mergées ver la branche main 
 
 **Éléments notables :**
 - nombreuses pull requests validées  
