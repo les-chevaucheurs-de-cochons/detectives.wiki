@@ -91,14 +91,25 @@ Elle est ensuite attrapée dans un [petit bloc de code d’exemple](https://gith
 *Deux tests unitaires pertinents.*  
 *→ Ajouter le lien GitHub correspondant.*
 
-**Spécification 1 –  demander_casier()**
+**Spécification 1 –  [demander_casier()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/b6d617a22d8ed51a76a29aab2768325ec81d2855/cli/affaires_cli.py#L9-L22)**
 
 Si l’utilisateur saisit o, oui, y ou yes (insensible à la casse et aux espaces), la fonction demander_casier() renvoie True. Si l’utilisateur saisit n ,non ou no, elle renvoie  False. Pour toute autre valeur, une exception CasierFormatError est levée puis attrapée dans la fonction, un message d’erreur est affiché et la saisie est redemandée jusqu’à ce qu’une réponse valide soit fournie.
 
-**Spécification 2 – Filtre par suspect dans action_filtre()**
+**Spécification 2 – Filtre par suspect dans [action_filtre()](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/b6d617a22d8ed51a76a29aab2768325ec81d2855/cli/affaires_cli.py#L533-L557)**
 
 Lorsque l’utilisateur choisit le filtre « Par suspect » dans action_filtre(), le programme affiche tous les suspects existants, demande un identifiant, puis ne conserve que les affaires pour lesquelles l’identifiant du suspect choisi apparaît dans l’ensemble des id_suspect liés à chaque affaire. Le résultat final est une liste d’affaires réduite aux seules affaires liées à ce suspect, ou un message « Aucun résultat » si aucune affaire ne correspond.
 
+
+**Test unitaire 1 – pré‑condition sur [a_casier](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/b6d617a22d8ed51a76a29aab2768325ec81d2855/test/test_suspect_casier.py#L7-L11) **
+
+Vérifie qu’affecter une valeur non booléenne ("oui") à la propriété a_casier déclenche bien une exception (ici ValueError) via le setter, ce qui garantit que le casier reste toujours de type booléen.
+
+
+**Test unitaire 2 – post‑condition sur [a_casier](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/b6d617a22d8ed51a76a29aab2768325ec81d2855/test/test_suspect_casier.py#L13-L17) **
+
+Vérifie que lorsqu’on affecte True à a_casier, la propriété renvoie bien True, ce qui confirme que la valeur est correctement enregistrée dans l’objet Suspect.
+
+**Le commit** : [feat(suspect): ajoute gestion du casier judiciaire](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/30b8b9875c53f09a7150f3397555c4c08fb6cbf5)
 
 ---
 
@@ -109,12 +120,30 @@ Lorsque l’utilisateur choisit le filtre « Par suspect » dans action_filtre()
 - *en pratique*  
 - *dans l’organisation*
 
+**En pratique**
+
+Mon apport principal porte sur l’interface en ligne de commande pour la gestion des affaires ( affaire_cli.py ). J’ai implémenté la boucle principale du menu, les actions de création, modification, suppression et filtrage des affaires, ainsi que la gestion interactive des liens avec les suspects, les armes et les lieux (inclus modification de database.py). J'ai aussi fait de la correction de bugs ou de potentielles failles sur le GUI. 
+
+**Dans l'organisation**
+
+J'ai fais plusieurs commits, les premiers n'étant pas très clairs car très conséquents. Je testais souvent le cli et le gui pour être sûr que ceux si ne contenaient pas de failles et correspondaient bien à ce que nous voulions. Je communiquais avec le groupe sur les changements que je complais appliquer prochainement.
+
+
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - *format de noms de commits*  
 - *nombre de commits*  
 - *utilisation de branches*  
 - *autres éléments pertinents*
+
+**Format et nombre de commits :**
+
+J'ai fais 8 commits (en dehors des commits de merge), chacun assez lourds car n'ayant pas pensé directement à la clarté des modifications apportées au code. les titres de ceux si sont relativement clairs dans le cadre d'un projet comme celui-ci.
+
+
+**Utilisation de branches** 
+
+Au début du projet j'ai créé une branche perso " CRUD-CLI " que j'ai gardé tout au long du projet et utilisé pour mes modifications dans le code. Une fois commit et push, je faisais un merge vers le main du repo.
 
 ---
 
