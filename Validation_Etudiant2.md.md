@@ -194,7 +194,9 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 
 [Creation Authentificateur](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/61a2dd034d6b4844d0a42e962107e305c10480dc)
 
-- Système de logs  
+- Système de logs (Utilisation de librairie Logging)
+
+[Creation Logger](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/b9568c9eb2a13f463d930a4411b0f39a39f926fa)
 
 ---
 
