@@ -140,18 +140,6 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 
 ### 10. Séance 3 — Git
 
-**Utilisation de Git :**
-- commits fréquents et explicites  
-- utilisation de branches dédiées (Diego-Branch) avant de merge dans le main  
-- pull requests validées et mergées  
-- historique clair montrant l’évolution du projet
-- utilisation et avancée du projet grace a l'onglet "Projet" de Guithub (trés utile)
-
-**Éléments notables :**
-- collaboration active à plusieurs 
-- travail collectif lorsequ'un membre etait perdu 
-- amélioration continue du projet
-
 - Utilisation de l'onglet Projet pour montrer au groupe ou en est chaque partie du projet 
 
 <img width="1800" height="400" alt="image" src="https://github.com/user-attachments/assets/577c4a85-2313-4ddf-865a-6fbcef801e21" />
@@ -161,6 +149,9 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 <img width="1550" height="300" alt="image" src="https://github.com/user-attachments/assets/6872394e-fab3-4f1e-b2ef-6c39c7f5531d" />
 
 - Plusieurs Merge Requests
+
+<img width="742" height="261" alt="image" src="https://github.com/user-attachments/assets/b6f7ec87-759e-4cb5-9054-05a327216455" />
+
 
 ---
 
