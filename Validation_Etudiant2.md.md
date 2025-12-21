@@ -79,12 +79,16 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 ### 6. Séance 2 — Exception
 
 **Gestion des exceptions :**
-- validation des entrées utilisateur (utilisateur et password) , si password incorrecte , pas acces au cli 
-- Review de commit de Louis sur utilisation de `try / except` 
+- Condition Pre qui nous permet de verifier si la date respecte bien le format necssaire 
+- Condition Post qui verifie si il y a bien un ID qui est ajouté a la nouvelle affaire  
+
+<img width="614" height="129" alt="image" src="https://github.com/user-attachments/assets/3f0a74fb-f925-475f-8da8-15f1d6e251a5" />
+
+<img width="770" height="135" alt="image" src="https://github.com/user-attachments/assets/b7c66964-b1a2-497d-ac57-c1f2c7ecf5a8" />
+
 
 [Commit class Affaire / PRE et POST (ligne 96 , ligne 115)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/acf834b22aaf4fd4a574118c3d5429adde2cea0c)
 
-[Utilisation de `try / except`](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
 
 
 ### 7. Séance 2 — Avancé
