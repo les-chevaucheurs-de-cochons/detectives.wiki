@@ -168,7 +168,7 @@ Tout le monde à  bien participé en général Diego plus sur le backend, Romain
 - filtres avancés
 <img width="292" height="307" alt="image" src="https://github.com/user-attachments/assets/894e9485-fa94-4371-8bd1-af19ad2aaf9c" />
 
-- workflow Git collaboratif
+- workflow Git collaboratif(j'ai créer les cartes)
 <img width="1433" height="668" alt="image" src="https://github.com/user-attachments/assets/79fd67e2-2948-4ce6-a350-dd8f13b96164" />
 
 - pipeline [GitHub Actions](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/a235f7dbb9c7fc07dec4a81c1aeadd2654fa5584) (CI)
