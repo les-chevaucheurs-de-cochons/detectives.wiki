@@ -85,7 +85,6 @@ Développer un logiciel de gestion et d'analyse d’enquêtes criminelles permet
 ### 📚 Types de données
 - **Enquête :** titre, date, lieu, statut, description.
 - **Suspect :** nom, prénom, âge, relations.
-- **Preuve :** type, description, lien avec une affaire.
 - **Arme, lieu, agent :** entités secondaires liées aux enquêtes.
 
 ### 💾 Stockage envisagé
@@ -94,7 +93,7 @@ Développer un logiciel de gestion et d'analyse d’enquêtes criminelles permet
 
 ---
 
-## 📅 Livrables et échéances
+## 7 📅 Livrables et échéances
 
 | 📦 Livrable | ⏳ Échéance prévue |
 |------------|-------------------|
