@@ -58,6 +58,9 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 **Utilisation de `@property` :**
 - J’ai encapsulé l’attribut statut via un @property avec setter afin de garantir une validation douce tout en conservant la compatibilité avec le code existant.
 
+<img width="625" height="337" alt="image" src="https://github.com/user-attachments/assets/c6d4c791-1ed4-4e63-ba2b-74415c23d31c" />
+
+
 [Commit @Property Dans Classe affaire (ligne 24)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/123ca85ce13a77ac201472b32e1e1b70d993500e)
 
 ### 5. Séance 2 — Containers
