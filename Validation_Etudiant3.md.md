@@ -26,22 +26,10 @@ Je me suis occupé de la [discussion avec le chatbot client](https://chatgpt.com
 
 J’ai participé à l’élaboration du premier diagramme de classes en début de projet, notamment pour définir les entités principales (Affaire, Suspect, Arme, Lieu) et leurs relations de base. En revanche, je ne me suis pas chargé de l’actualiser lorsque de nouvelles classes et fonctionnalités ont été ajoutées en fin de projet, cette mise à jour ayant été réalisée par d’autres membres de l’équipe.
 
-Donc celui-ci:
-
-
-
-
-
-Et non celui-ci:
-
-<img width="202" height="414" alt="528241599-ba80dedd-e628-400a-ac2d-c6ad474c1df7" src="https://github.com/user-attachments/assets/f6921465-31cb-46ba-bb27-c0d7729fea90" />
-
-
 De même pour le diagramme de la db, j'ai participé à l'élaboration de celui-ci:
 
 
 <img width="307" height="208" alt="db" src="https://github.com/user-attachments/assets/a06b7978-58f9-4582-8f47-e6d2a007eb69" />
-
 
 
 Et non celui-ci:
