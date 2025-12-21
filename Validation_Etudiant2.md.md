@@ -167,13 +167,9 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 - pipeline [GitHub Actions](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/a235f7dbb9c7fc07dec4a81c1aeadd2654fa5584) (CI)
 
 **Exemples bonus remplis :**
-- Application exploitant une base de données  
-- Architecture MV*  
+- Authentification Login
 - Système de logs  
-- Workflow Git collaboratif  
-- Automatisation CI avec GitHub Actions
-- Création d'un exécutable
 
 ---
 
-*Dernière mise à jour : 17/12/2025*
+*Dernière mise à jour : 21/12/2025*
