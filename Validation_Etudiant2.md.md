@@ -49,6 +49,8 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 - instanciation des objets via des méthodes dédiées  
 - utilisation cohérente des objets dans la logique métier
 
+<img width="197" height="238" alt="image" src="https://github.com/user-attachments/assets/063b9095-b5ed-45cb-918a-b16519719f21" />
+
 
 [Commit Classe Preuve](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/6f9de058fdd06b49b62d9110cb6c3f18a4727cb3)
 
@@ -117,14 +119,10 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 
-**Spécifications définies :**
-- un utilisateur doit encoder le password correcte afin de rentrer dans le Cli / Gui   
-- un code postal ne peut pas être créé s’il existe déjà dans la base (Louis)
-
-**Validation :**
-- tests manuels systématiques de toute nouvelle implementation 
-- validation automatique partielle via initialisation contrôlée du projet
-- review test pipeline de Louis
+- Détecter rapidement les régressions lors des modifications du code.
+- Vérifier les comportements attendus sur les cas normaux et sur les cas d’erreur.
+- Tester la logique métier de manière isolée, sans dépendre de la base de données ni de l’interface graphique.
+- Nous avons utilisé le module unittest de python
 
 [Commit test Unitaires](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/018205236ee3bce86d9d362a1e245a694b2da5d0)
 
