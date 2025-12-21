@@ -20,10 +20,12 @@ J’ai participé à la rédaction du cahier des charges fonctionnel du projet .
 
 [Point 6](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md#6-%EF%B8%8F-données-stockage-et-intégration)
 
+<img width="1084" height="578" alt="image" src="https://github.com/user-attachments/assets/35aaa679-e677-4d87-84e7-43a64d3e3cc1" />
 
-J’ai notamment contribué à :
-- les classes a implementer ainsi que la liaison logiques entre elles (gestion des affaires, suspects, armes, lieux)  
-- définir clairement les objectifs a atteindre lors du projet 
+<img width="878" height="287" alt="image" src="https://github.com/user-attachments/assets/4ff4ab7e-d0bc-4e29-992f-2fb400c5011e" />
+
+<img width="584" height="341" alt="image" src="https://github.com/user-attachments/assets/8e74718b-01a6-4f76-8ba2-3ca035df8bda" />
+
 
 Le cahier des charges a été relu, complété et corrigé tout au long du projet afin de rester cohérent avec les fonctionnalités réellement implémentées.
 
