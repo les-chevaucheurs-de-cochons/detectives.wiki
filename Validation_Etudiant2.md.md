@@ -126,9 +126,11 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 - validation automatique partielle via initialisation contrôlée du projet
 - review test pipeline de Louis
 
-[Commit Class Auth](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/61a2dd034d6b4844d0a42e962107e305c10480dc)
+[Commit test Unitaires](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/018205236ee3bce86d9d362a1e245a694b2da5d0)
 
-[Commit Louis](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/3883e3b239452a39d80d895866e7b716a844ff98)
+<img width="901" height="131" alt="image" src="https://github.com/user-attachments/assets/d6c6d22b-fb3f-47fa-a57c-91a78c03180e" />
+
+
 
 ---
 
