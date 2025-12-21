@@ -56,9 +56,7 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 ### 4. Séance 2 — @property
 
 **Utilisation de `@property` :**
-- encapsuler l’attribut type de la classe Preuve 
-- attribut est stocké de manière interne sous la forme _type et accessible via une propriété
-- améliore la lisibilité du code et prépare la classe à de futures validations
+- J’ai encapsulé l’attribut statut via un @property avec setter afin de garantir une validation douce tout en conservant la compatibilité avec le code existant.
 
 [Commit @Property Dans Classe affaire (ligne 24)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/123ca85ce13a77ac201472b32e1e1b70d993500e)
 
