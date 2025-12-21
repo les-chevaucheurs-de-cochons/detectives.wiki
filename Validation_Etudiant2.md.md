@@ -154,11 +154,11 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 
 - Utilisation de l'onglet Projet pour montrer au groupe ou en est chaque partie du projet 
 
-<img width="1909" height="910" alt="image" src="https://github.com/user-attachments/assets/577c4a85-2313-4ddf-865a-6fbcef801e21" />
+<img width="1909" height="700" alt="image" src="https://github.com/user-attachments/assets/577c4a85-2313-4ddf-865a-6fbcef801e21" />
 
 - Utilisation de branch personelle pour commit avant de merge dans le main 
 
-<img width="1550" height="461" alt="image" src="https://github.com/user-attachments/assets/6872394e-fab3-4f1e-b2ef-6c39c7f5531d" />
+<img width="1550" height="300" alt="image" src="https://github.com/user-attachments/assets/6872394e-fab3-4f1e-b2ef-6c39c7f5531d" />
 
 - Plusieurs Merge Requests
 
