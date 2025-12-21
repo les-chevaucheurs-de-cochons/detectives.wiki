@@ -38,7 +38,7 @@ Le diagramme UML s’est ensuite construit progressivement, au fur et à mesure 
 
 #### Quelles classes avez-vous implémentées ?
 J’ai implémenté la classe MainWindow, qui gère la fenêtre principale de l’interface graphique (GUI).
-
+J'ai aussi participé a l'implémentation de la classe GestionEnquête(notament sur des fonctions CRUD en rapport avec les autres classes)[commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/4eca946664b9d1be7e73a5d0eea058e6007a360b).
 Le reste du GUI a été en partie généré à l’aide d’outils d’IA générative, puis adapté si nécessaire.
 
 #### Quelles classes du diagramme de classes avez-vous corrigées ?
@@ -121,12 +121,13 @@ Fonction `creer_ville` [Lien docstring/fonction](https://github.com/les-chevauch
 ### 9. Séance 3 — Participation
 
 **Apport pratique :**
-Tout le monde à  bien participé en général Diego plus sur le backend, Romain sur le CLI et moi sur le GUI, mais chacun a pu reciew et ecrire un peu de code partout.
+Tout le monde à  bien participé en général Diego plus sur le backend, Romain sur le CLI et moi sur le GUI et la classe Gestion enquête, mais chacun a pu reciew et ecrire un peu de code partout.
 
 [- Développement avancé de l’interface graphique (Tkinter)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/6d03123a34be251aa58659bf154970ec356bdc9a) J'ai beaucoup été aider par l'ia générative mais surtout au niveau de la documentation.
 - Mise en place du mur d’enquête interactif ([canvas](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/48361ba97334456e49c08fec5fcf93f40ef5ec17), [post-it](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/48361ba97334456e49c08fec5fcf93f40ef5ec17), [liens visuels](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/c0f3bf5645bb3ae84f5a3c484a4a4ee554de6399))  
 - ajout de filtres avancés [(dates, armes, suspects)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
-- J'ai aussi travailler en partie sur la [base de donnée](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/72404a25d04fb4f296ff97dd6e469ae552e34078) sqlite/uml
+- J'ai aussi travailler en partie sur la [base de donnée(commit)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/72404a25d04fb4f296ff97dd6e469ae552e34078) sqlite/uml
+- Ajout des fonctions CRUD de la classe GestionEnquete [commit](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/4eca946664b9d1be7e73a5d0eea058e6007a360b)
 
 **Apport organisationnel :**
 - travail structuré via branches Git  
