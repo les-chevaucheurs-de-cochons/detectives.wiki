@@ -26,7 +26,6 @@ J’ai participé à la rédaction du cahier des charges fonctionnel du projet .
 
 <img width="584" height="341" alt="image" src="https://github.com/user-attachments/assets/8e74718b-01a6-4f76-8ba2-3ca035df8bda" />
 
-
 Le cahier des charges a été relu, complété et corrigé tout au long du projet afin de rester cohérent avec les fonctionnalités réellement implémentées.
 
 ---
