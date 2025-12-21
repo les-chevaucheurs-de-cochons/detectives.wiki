@@ -130,7 +130,7 @@ Dans backend/suspect.py, décorateur standard @property et son setter pour a_ca
 
 **Filtres**
 
-Dans cli/affaires_cli.py, utilisation des compréhensions de liste et des sets pour filtrer et sélectionner des données. [lien1](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/ad8fef3dd553b9aac4f04c491f14181df1c90ad7/cli/affaires_cli.py#L526-L530)[lien2](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/ad8fef3dd553b9aac4f04c491f14181df1c90ad7/cli/affaires_cli.py#L552-L557)
+Dans cli/affaires_cli.py, utilisation des compréhensions de liste et des sets pour filtrer et sélectionner des données. [lien1](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/ad8fef3dd553b9aac4f04c491f14181df1c90ad7/cli/affaires_cli.py#L526-L530), [lien2](https://github.com/les-chevaucheurs-de-cochons/detectives/blob/ad8fef3dd553b9aac4f04c491f14181df1c90ad7/cli/affaires_cli.py#L552-L557)
 
 
 ---
@@ -237,4 +237,4 @@ exceptions personnalisées : ValidationSuspectError et CasierFormatError.
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : [21/12/25]*
