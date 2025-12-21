@@ -93,7 +93,7 @@ Développer un logiciel de gestion et d'analyse d’enquêtes criminelles permet
 
 ---
 
-## 7 📅 Livrables et échéances
+## 7. 📅 Livrables et échéances
 
 | 📦 Livrable | ⏳ Échéance prévue |
 |------------|-------------------|
