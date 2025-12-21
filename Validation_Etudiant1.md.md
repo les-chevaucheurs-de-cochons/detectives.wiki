@@ -111,8 +111,8 @@ Fonction `creer_ville` [Lien docstring/fonction](https://github.com/les-chevauch
 **Apport pratique :**
 Tout le monde à  bien participé en général Diego plus sur le backend, Romain sur le CLI et moi sur le GUI, mais chacun a pu reciew et ecrire un peu de code partout.
 
-[- développement avancé de l’interface graphique (Tkinter)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/6d03123a34be251aa58659bf154970ec356bdc9a)
-- mise en place du mur d’enquête interactif ([canvas](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/48361ba97334456e49c08fec5fcf93f40ef5ec17), [post-it](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/48361ba97334456e49c08fec5fcf93f40ef5ec17), [liens visuels](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/c0f3bf5645bb3ae84f5a3c484a4a4ee554de6399))  
+[- Développement avancé de l’interface graphique (Tkinter)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/6d03123a34be251aa58659bf154970ec356bdc9a) J'ai beaucoup été aider par l'ia générative mais surtout au niveau de la documentation.
+- Mise en place du mur d’enquête interactif ([canvas](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/48361ba97334456e49c08fec5fcf93f40ef5ec17), [post-it](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/48361ba97334456e49c08fec5fcf93f40ef5ec17), [liens visuels](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/c0f3bf5645bb3ae84f5a3c484a4a4ee554de6399))  
 - ajout de filtres avancés [(dates, armes, suspects)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
 
 **Apport organisationnel :**
@@ -128,8 +128,11 @@ Tout le monde à  bien participé en général Diego plus sur le backend, Romain
 ### 10. Séance 3 — Git
 
 **Utilisation de Git :**
-- commits fréquents et explicites  
-- utilisation de branches dédiées (`gui`, `gui3`, `test-unitest`)  
+- commits fréquents et explicites. Exemple : 
+<img width="658" height="579" alt="image" src="https://github.com/user-attachments/assets/400487f4-0614-4b96-89fc-ab9e92c61e97" />
+<img width="422" height="138" alt="image" src="https://github.com/user-attachments/assets/e00bd300-cdc2-426c-a5e8-4def73884435" />
+
+- utilisation de branches dédiées (`gui`, `gui3`, `test-unitest`)(voir image point 9.)
 - pull requests validées et mergées  
 - historique clair montrant l’évolution du projet
 
@@ -143,24 +146,27 @@ Tout le monde à  bien participé en général Diego plus sur le backend, Romain
 ## Bonus
 
 **Éléments valorisants du projet :**
-- application complète avec CLI et GUI synchronisés  
-- exploitation d’une base de données SQLite  
+- application complète avec CLI et GUI synchronisés
+- exploitation d’une base de données SQLite, la base de donnée permet de tout sauvegarder, elle est en local.
 - architecture de type *Model – View – Controller logique*  
-- système de logs  
 - visualisation graphique des liens entre affaires  
-- filtres avancés  
-- workflow Git collaboratif  
+<img width="571" height="254" alt="image" src="https://github.com/user-attachments/assets/f73225a4-46cb-461c-bb53-9aff40aee1ac" />
+
+- filtres avancés
+<img width="292" height="307" alt="image" src="https://github.com/user-attachments/assets/894e9485-fa94-4371-8bd1-af19ad2aaf9c" />
+
+- workflow Git collaboratif
+<img width="1433" height="668" alt="image" src="https://github.com/user-attachments/assets/79fd67e2-2948-4ce6-a350-dd8f13b96164" />
+
 - pipeline [GitHub Actions](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/a235f7dbb9c7fc07dec4a81c1aeadd2654fa5584) (CI)
 
-**Exemples bonus remplis :**
 - Application exploitant une base de données  
-- Architecture MV*  
-- Système de logs  
-- Workflow Git collaboratif  
 - Automatisation CI avec GitHub Actions
-- Création d'un exécutable
+- Création d'un exécutable pour le gui(à l'aide de pyinstaller)
+<img width="1260" height="422" alt="image" src="https://github.com/user-attachments/assets/c7a08d8a-cdfe-48c8-975c-978e0b814dca" />
+
 
 
 ---
 
-*Dernière mise à jour : 16/12/2025*
+*Dernière mise à jour : 21/12/2025*
