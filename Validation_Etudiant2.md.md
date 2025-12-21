@@ -189,6 +189,11 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 
 **Exemples bonus remplis :**
 - Authentification Login
+
+<img width="294" height="229" alt="image" src="https://github.com/user-attachments/assets/d80e9847-a467-402f-ab78-6cacb775c548" />
+
+[Creation Authentificateur](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/61a2dd034d6b4844d0a42e962107e305c10480dc)
+
 - Système de logs  
 
 ---
