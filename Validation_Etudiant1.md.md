@@ -27,12 +27,24 @@ Le cahier des charges a été relu, complété et corrigé tout au long du proje
 
 ### 2. Séance 1 — Diagramme UML
 
+#### À quelles parties du diagramme de classes avez-vous collaboré ?
+J’ai participé à l’idée globale de l’architecture, notamment au fait qu’il y aurait  
+une **classe de gestion centrale** servant d’interface entre le **GUI**, le **CLI** et la logique métier.
 
-| Question | Justification                                                                                                                                                            | Image |
-|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|
-|A quelles parties du diagramme de classes avez-vous collaboré ?| J'ai  participé a l'iddée du fait qu'il y aurait une classe de gestion qui ferait une interface pour le gui, cli, l'uml s'est ensuite fait au fur et a mesure du projet. | <img width="800" height="1200" alt="dsfsdfdsf" src="https://github.com/user-attachments/assets/5f39b322-c51f-4b0b-b0c7-d30be0527f8f" />
-|Quelles classes avez-vous implémentées ?| J'ai implementé la classe main_window qui gère la fenêtre pricipale du gui(le reste du gui ayant été principalement gènérer par IA générative).                          |
-|Quelles classes du diagramme de classes avez vous corrigées ?| J'ai corrigè la classe Lieu et Arme en leurs retirants des variables qui servaient pour le gui et qui mainenant ne servent plus(en l'occurence des coordonées x,y)       |
+Le diagramme UML s’est ensuite construit **progressivement**, au fur et à mesure de l’avancement du projet.
+
+<img width="400" height="600" alt="Diagramme UML" src="https://github.com/user-attachments/assets/5f39b322-c51f-4b0b-b0c7-d30be0527f8f" />
+
+
+#### Quelles classes avez-vous implémentées ?
+J’ai implémenté la classe MainWindow, qui gère la fenêtre principale de l’interface graphique (GUI).
+
+Le reste du GUI a été principalement généré à l’aide d’outils d’IA générative, puis adapté si nécessaire.
+
+#### Quelles classes du diagramme de classes avez-vous corrigées ?
+J’ai corrigé les classes Lieu et Arme en supprimant des variables qui étaient initialement prévues pour le GUI  
+mais qui ne sont plus utilisées, notamment les coordonnées x et y.
+
 
 
 ---
@@ -114,13 +126,14 @@ Tout le monde à  bien participé en général Diego plus sur le backend, Romain
 [- Développement avancé de l’interface graphique (Tkinter)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/6d03123a34be251aa58659bf154970ec356bdc9a) J'ai beaucoup été aider par l'ia générative mais surtout au niveau de la documentation.
 - Mise en place du mur d’enquête interactif ([canvas](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/48361ba97334456e49c08fec5fcf93f40ef5ec17), [post-it](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/48361ba97334456e49c08fec5fcf93f40ef5ec17), [liens visuels](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/c0f3bf5645bb3ae84f5a3c484a4a4ee554de6399))  
 - ajout de filtres avancés [(dates, armes, suspects)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/81f4506567fb0c785d22d003f356c369d45c49c5)
+- J'ai aussi travailler en partie sur la [base de donnée](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/72404a25d04fb4f296ff97dd6e469ae552e34078) sqlite/uml
 
 **Apport organisationnel :**
 - travail structuré via branches Git  
 
 <img width="1337" height="742" alt="Capture d&#39;écran 2025-12-17 204726" src="https://github.com/user-attachments/assets/8aff3ceb-64e0-4324-96cc-ee39bdf7ccee" />
 
-- intégration et amélioration du code des autres membres  
+- intégration et amélioration du code des autres membres. Par exemples les classes [Lieu](url)et [Arme](url)
 - participation active aux pull requests
 
 ---
@@ -146,7 +159,8 @@ Tout le monde à  bien participé en général Diego plus sur le backend, Romain
 
 **Éléments valorisants du projet :**
 - application complète avec CLI et GUI synchronisés
-- exploitation d’une base de données SQLite, la base de donnée permet de tout sauvegarder, elle est en local.
+- exploitation d’une base de données SQLite, la base de donnée permet de tout sauvegarder, elle est en local(Elle se crée pendant la première éxécution).
+<img width="145" height="30" alt="image" src="https://github.com/user-attachments/assets/14e9293d-2790-4558-a898-1eda855c224f" />
 - architecture de type *Model – View – Controller logique*  
 - visualisation graphique des liens entre affaires  
 <img width="571" height="254" alt="image" src="https://github.com/user-attachments/assets/f73225a4-46cb-461c-bb53-9aff40aee1ac" />
@@ -161,6 +175,7 @@ Tout le monde à  bien participé en général Diego plus sur le backend, Romain
 
 - Application exploitant une base de données  
 - Automatisation CI avec GitHub Actions
+<img width="861" height="560" alt="image" src="https://github.com/user-attachments/assets/e1214d51-309c-4aa9-a078-2c364f57d280" />
 - Création d'un exécutable pour le gui(à l'aide de pyinstaller)
 <img width="1260" height="422" alt="image" src="https://github.com/user-attachments/assets/c7a08d8a-cdfe-48c8-975c-978e0b814dca" />
 
