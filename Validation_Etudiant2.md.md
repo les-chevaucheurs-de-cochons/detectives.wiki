@@ -12,7 +12,12 @@
 ### 1. Séance 1 — Cahier des charges
 
 **Travail réalisé :**  
-J’ai participé à la rédaction du cahier des charges fonctionnel du projet , au niveau de la définition du probleme et des idées concernant le stockage des données. **.
+J’ai participé à la rédaction du cahier des charges fonctionnel du projet . Sur les points 4,5 et 6. **.
+
+[Point 4](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md#4--fonctionnalités-attendues)
+[Point 5](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md#5-%EF%B8%8F-contraintes-techniques-et-autres)
+[Point 6](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md#6-%EF%B8%8F-données-stockage-et-intégration)
+
 
 J’ai notamment contribué à :
 - les classes a implementer ainsi que la liaison logiques entre elles (gestion des affaires, suspects, armes, lieux)  
