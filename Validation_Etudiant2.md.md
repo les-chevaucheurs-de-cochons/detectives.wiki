@@ -140,6 +140,8 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 
 ### 10. Séance 3 — Git
 
+**Utilisation de Git :**
+
 - Utilisation de l'onglet Projet pour montrer au groupe ou en est chaque partie du projet 
 
 <img width="1800" height="400" alt="image" src="https://github.com/user-attachments/assets/577c4a85-2313-4ddf-865a-6fbcef801e21" />
