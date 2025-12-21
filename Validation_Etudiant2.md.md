@@ -15,7 +15,9 @@
 J’ai participé à la rédaction du cahier des charges fonctionnel du projet . Sur les points 4,5 et 6. **.
 
 [Point 4](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md#4--fonctionnalités-attendues)
+
 [Point 5](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md#5-%EF%B8%8F-contraintes-techniques-et-autres)
+
 [Point 6](https://github.com/les-chevaucheurs-de-cochons/detectives/wiki/Cahier_des_charges.md#6-%EF%B8%8F-données-stockage-et-intégration)
 
 
