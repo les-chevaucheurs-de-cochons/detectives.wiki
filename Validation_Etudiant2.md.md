@@ -97,11 +97,11 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 - générateurs : range dans l'Auth
 - décorateurs : @classmethod dans lieu.py
 
-[Commit @classmethod, Lieu](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/c3de204148d3578a591bd455056962d452cd6cdb)
+[Commit @classmethod, Lieu (ligne 41)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/c3de204148d3578a591bd455056962d452cd6cdb)
 
-[Commit in range, Auth](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/61a2dd034d6b4844d0a42e962107e305c10480dc)
+[Commit in range, Auth (ligne 92)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/61a2dd034d6b4844d0a42e962107e305c10480dc)
 
-[Commit Slicing Tuple, Lieu](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/c3de204148d3578a591bd455056962d452cd6cdb)
+[Commit Slicing Tuple, Lieu (ligne 137)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/c3de204148d3578a591bd455056962d452cd6cdb)
 
 ---
 
