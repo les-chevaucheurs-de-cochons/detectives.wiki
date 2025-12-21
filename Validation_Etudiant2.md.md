@@ -60,7 +60,7 @@ Le diagramme UML a été mis à jour régulièrement pour refléter l’architec
 - attribut est stocké de manière interne sous la forme _type et accessible via une propriété
 - améliore la lisibilité du code et prépare la classe à de futures validations
 
-[Commit @dataclass Dans Classe Preuve](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/6f9de058fdd06b49b62d9110cb6c3f18a4727cb3)
+[Commit @Property Dans Classe affaire (ligne 24)](https://github.com/les-chevaucheurs-de-cochons/detectives/commit/123ca85ce13a77ac201472b32e1e1b70d993500e)
 
 ### 5. Séance 2 — Containers
 
